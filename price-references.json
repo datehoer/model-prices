@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "description": "Verified source tariffs that are NOT imported into newapi-pricing.json. These are reference data, never billing fallbacks. Reasons describe missing metering, protocol support, identity evidence, or retired endpoints.",
+  "checked_at": "2026-11-01",
+  "models": {
+    "MiniMax/speech-02-hd": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "rates": {
+        "currency": "CNY",
+        "region": "Beijing",
+        "per_10000_characters": "3.5",
+        "cloned_voice_first_use": "9.9",
+        "catalog_cny_per_usd": "6.78"
+      },
+      "reason": "The native Model Studio speech interface/character counting must be validated. The one-time cloned-voice activation fee is charged at first synthesis and cannot be inferred from text_chars. These prefixed models have Alibaba tariffs, not MiniMax global USD tariffs."
+    },
+    "MiniMax/speech-02-turbo": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "rates": {
+        "currency": "CNY",
+        "region": "Beijing",
+        "per_10000_characters": "2",
+        "cloned_voice_first_use": "9.9",
+        "catalog_cny_per_usd": "6.78"
+      },
+      "reason": "The native Model Studio speech interface/character counting must be validated. The one-time cloned-voice activation fee is charged at first synthesis and cannot be inferred from text_chars. These prefixed models have Alibaba tariffs, not MiniMax global USD tariffs."
+    },
+    "MiniMax/speech-2.8-hd": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "rates": {
+        "currency": "CNY",
+        "region": "Beijing",
+        "per_10000_characters": "3.5",
+        "cloned_voice_first_use": "9.9",
+        "catalog_cny_per_usd": "6.78"
+      },
+      "reason": "The native Model Studio speech interface/character counting must be validated. The one-time cloned-voice activation fee is charged at first synthesis and cannot be inferred from text_chars. These prefixed models have Alibaba tariffs, not MiniMax global USD tariffs."
+    },
+    "MiniMax/speech-2.8-turbo": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "rates": {
+        "currency": "CNY",
+        "region": "Beijing",
+        "per_10000_characters": "2",
+        "cloned_voice_first_use": "9.9",
+        "catalog_cny_per_usd": "6.78"
+      },
+      "reason": "The native Model Studio speech interface/character counting must be validated. The one-time cloned-voice activation fee is charged at first synthesis and cannot be inferred from text_chars. These prefixed models have Alibaba tariffs, not MiniMax global USD tariffs."
+    },
+    "fun-asr-flash-2026-06-15": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "rates": {
+        "currency": "CNY",
+        "region": "Beijing",
+        "per_second": "0.00022",
+        "catalog_cny_per_usd": "6.78"
+      },
+      "reason": "Native Model Studio ASR accepts protocols/remote audio not covered by the current uploaded-file duration meter. Verify a measurable file route or implement the native duration meter first."
+    },
+    "gemini-2.5-flash-native-audio-preview-12-2025": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "text_input": "0.5",
+          "audio_video_input": "3",
+          "text_output": "2",
+          "audio_output": "12"
+        }
+      },
+      "reason": "VIDEO input tokens are not mapped to the independently priced audio/video category by the current consumer. No latest or September alias is inferred from the December snapshot."
+    },
+    "gemini-3.1-flash-live-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "text_input": "0.75",
+          "audio_input": "3",
+          "image_video_input": "1",
+          "text_output": "4.5",
+          "audio_output": "12"
+        }
+      },
+      "reason": "Video input tokens have a different rate from text, but the current Gemini usage conversion does not map VIDEO into a separate billed category. Requires complete native Live modality accounting."
+    },
+    "gemini-embedding-2": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "text_input": "0.20",
+          "image_input": "0.45",
+          "audio_input": "6.50",
+          "video_input": "12"
+        }
+      },
+      "reason": "Video and DOCUMENT modality counters are not represented separately by the current expression token environment. A text-only approximation would undercharge other accepted modalities."
+    },
+    "gemini-omni-1.1-flash": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "input": "1.50",
+          "text_output": "9",
+          "video_output": "17.50"
+        }
+      },
+      "reason": "The current expression engine has no independent video-output token variable. Do not merge video output into the text completion term."
+    },
+    "gpt-5-search-api": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "input": "1.25",
+          "cached_input": "0.125",
+          "output": "10"
+        },
+        "web_search_per_1000_calls": "10"
+      },
+      "reason": "The current pricing page publishes this exact base model but its dedicated model page returns 404. Search-call counting must be verified for the Chat Completions search-model path before importing a complete tariff. No dated snapshot is inferred.",
+      "evidence_urls": [
+        "https://developers.openai.com/api/docs/guides/tools-web-search"
+      ]
+    },
+    "gpt-live-transcribe": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_minute": "0.017"
+      },
+      "reason": "The host audio_seconds meter handles uploaded files, not live streaming duration. A live-duration meter is required; do not route this tariff through the file meter."
+    },
+    "gpt-realtime-translate": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_minute": "0.034"
+      },
+      "reason": "Requires live-stream duration metering; the current uploaded-file meter is incompatible."
+    },
+    "gpt-realtime-whisper": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_minute": "0.017"
+      },
+      "reason": "The host audio_seconds meter handles uploaded files, not live streaming duration. A live-duration meter is required; do not route this tariff through the file meter."
+    },
+    "grok-imagine-image-2.0": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://docs.x.ai/developers/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_input_image": "0.01",
+        "per_output_image": {
+          "low_1k": "0.04",
+          "low_1.5k": "0.05",
+          "low_2k": "0.06",
+          "medium_1k": "0.06",
+          "medium_1.5k": "0.07",
+          "medium_2k": "0.08"
+        }
+      },
+      "reason": "Input-image count has a separate charge, and the current image request environment exposes only output image_count. The configured reverse-proxy model slug does not establish native xAI purchase cost. Do not omit edit input charges or infer other Grok aliases."
+    },
+    "lyria-3-clip-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_song": "0.04"
+      },
+      "reason": "Native music-generation requests need song-count usage/endpoint support. The existing task plugin supports Veo, not Lyria. Do not treat music output as speech text characters or audio tokens."
+    },
+    "lyria-3-pro-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_song": "0.08"
+      },
+      "reason": "Native music-generation requests need song-count usage/endpoint support. The existing task plugin supports Veo, not Lyria. Do not treat music output as speech text characters or audio tokens."
+    },
+    "models/gemini-2.5-flash-native-audio-preview-12-2025": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "text_input": "0.5",
+          "audio_video_input": "3",
+          "text_output": "2",
+          "audio_output": "12"
+        }
+      },
+      "reason": "VIDEO input tokens are not mapped to the independently priced audio/video category by the current consumer. No latest or September alias is inferred from the December snapshot."
+    },
+    "models/gemini-3.1-flash-live-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "text_input": "0.75",
+          "audio_input": "3",
+          "image_video_input": "1",
+          "text_output": "4.5",
+          "audio_output": "12"
+        }
+      },
+      "reason": "Video input tokens have a different rate from text, but the current Gemini usage conversion does not map VIDEO into a separate billed category. Requires complete native Live modality accounting."
+    },
+    "models/gemini-3.8-live": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "text_input": "0.75",
+          "audio_input": "3",
+          "image_video_input": "1",
+          "text_output": "4.5",
+          "audio_output": "12"
+        }
+      },
+      "reason": "Video input tokens have a different rate from text, but the current Gemini usage conversion does not map VIDEO into a separate billed category. Requires complete native Live modality accounting."
+    },
+    "models/gemini-3.8-live-extended-thinking": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "text_input": "0.75",
+          "audio_input": "3",
+          "image_video_input": "1",
+          "text_output": "4.5",
+          "audio_output": "12"
+        }
+      },
+      "reason": "Video input tokens have a different rate from text, but the current Gemini usage conversion does not map VIDEO into a separate billed category. Requires complete native Live modality accounting."
+    },
+    "models/gemini-embedding-2": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "text_input": "0.20",
+          "image_input": "0.45",
+          "audio_input": "6.50",
+          "video_input": "12"
+        }
+      },
+      "reason": "Video and DOCUMENT modality counters are not represented separately by the current expression token environment. A text-only approximation would undercharge other accepted modalities."
+    },
+    "models/gemini-omni-1.1-flash": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_million_tokens": {
+          "input": "1.50",
+          "text_output": "9",
+          "video_output": "17.50"
+        }
+      },
+      "reason": "The current expression engine has no independent video-output token variable. Do not merge video output into the text completion term."
+    },
+    "models/lyria-3-clip-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_song": "0.04"
+      },
+      "reason": "Native music-generation requests need song-count usage/endpoint support. The existing task plugin supports Veo, not Lyria. Do not treat music output as speech text characters or audio tokens."
+    },
+    "models/lyria-3-pro-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_song": "0.08"
+      },
+      "reason": "Native music-generation requests need song-count usage/endpoint support. The existing task plugin supports Veo, not Lyria. Do not treat music output as speech text characters or audio tokens."
+    },
+    "models/lyria-3.5": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "rates": {
+        "currency": "USD",
+        "per_song": "0.08"
+      },
+      "reason": "Requires native music endpoint and song-count metering, which the current consumer does not implement."
+    },
+    "qwen-audio-3.0-asr-flash": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "rates": {
+        "currency": "CNY",
+        "region": "Beijing",
+        "per_second": "0.00022",
+        "catalog_cny_per_usd": "6.78"
+      },
+      "reason": "Native Model Studio ASR accepts protocols/remote audio not covered by the current uploaded-file duration meter. Verify a measurable file route or implement the native duration meter first."
+    },
+    "qwen-mt-uni": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "rates": {
+        "currency": "CNY",
+        "region": "Beijing",
+        "per_million_tokens": {
+          "text_input": "65",
+          "document_input": "20",
+          "image_input": "32",
+          "audio_input": "400"
+        },
+        "catalog_cny_per_usd": "6.78"
+      },
+      "reason": "Input-only tariff varies between text and documents. The current token environment has no separate document-input category; a single prompt rate is incorrect."
+    },
+    "qwen3-asr-flash-realtime": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "rates": {
+        "currency": "CNY",
+        "region": "Beijing",
+        "per_second": "0.00033",
+        "catalog_cny_per_usd": "6.78"
+      },
+      "reason": "Requires native realtime duration accounting; do not apply the uploaded-file meter to a streaming session."
+    },
+    "veo-3.1-fast-generate-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/veo",
+      "rates": {
+        "currency": "USD",
+        "historical_per_output_second": {
+          "standard_720p_1080p": "0.40",
+          "standard_4k": "0.60",
+          "fast_720p": "0.10",
+          "fast_1080p": "0.12",
+          "fast_4k": "0.30",
+          "lite_720p": "0.05",
+          "lite_1080p": "0.08"
+        }
+      },
+      "reason": "The current official guide says these preview endpoints shut down October 22, 2026; current main pricing no longer lists them. Historical native per-second rates and current reseller fixed-request quotes are different contracts. Do not silently substitute a GA/Omni model or apply a reseller quote to the native route.",
+      "evidence_urls": [
+        "https://ai.google.dev/gemini-api/docs/pricing?authuser=0"
+      ]
+    },
+    "veo-3.1-generate-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/veo",
+      "rates": {
+        "currency": "USD",
+        "historical_per_output_second": {
+          "standard_720p_1080p": "0.40",
+          "standard_4k": "0.60",
+          "fast_720p": "0.10",
+          "fast_1080p": "0.12",
+          "fast_4k": "0.30",
+          "lite_720p": "0.05",
+          "lite_1080p": "0.08"
+        }
+      },
+      "reason": "The current official guide says these preview endpoints shut down October 22, 2026; current main pricing no longer lists them. Historical native per-second rates and current reseller fixed-request quotes are different contracts. Do not silently substitute a GA/Omni model or apply a reseller quote to the native route.",
+      "evidence_urls": [
+        "https://ai.google.dev/gemini-api/docs/pricing?authuser=0"
+      ]
+    },
+    "veo-3.1-lite-generate-preview": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/veo",
+      "rates": {
+        "currency": "USD",
+        "historical_per_output_second": {
+          "standard_720p_1080p": "0.40",
+          "standard_4k": "0.60",
+          "fast_720p": "0.10",
+          "fast_1080p": "0.12",
+          "fast_4k": "0.30",
+          "lite_720p": "0.05",
+          "lite_1080p": "0.08"
+        }
+      },
+      "reason": "The current official guide says these preview endpoints shut down October 22, 2026; current main pricing no longer lists them. Historical native per-second rates and current reseller fixed-request quotes are different contracts. Do not silently substitute a GA/Omni model or apply a reseller quote to the native route.",
+      "evidence_urls": [
+        "https://ai.google.dev/gemini-api/docs/pricing?authuser=0"
+      ]
+    },
+    "voxtral-mini-realtime-2602": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-26-02",
+      "rates": {
+        "currency": "USD",
+        "per_minute": "0.006"
+      },
+      "reason": "Aliases verified in the official /v1/models catalog. Requires native Mistral realtime protocol and live-duration metering, not the uploaded-file meter."
+    },
+    "voxtral-mini-realtime-latest": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-26-02",
+      "rates": {
+        "currency": "USD",
+        "per_minute": "0.006"
+      },
+      "reason": "Aliases verified in the official /v1/models catalog. Requires native Mistral realtime protocol and live-duration metering, not the uploaded-file meter."
+    },
+    "voxtral-mini-transcribe-realtime-2602": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-26-02",
+      "rates": {
+        "currency": "USD",
+        "per_minute": "0.006"
+      },
+      "reason": "Aliases verified in the official /v1/models catalog. Requires native Mistral realtime protocol and live-duration metering, not the uploaded-file meter."
+    },
+    "voxtral-mini-tts-2603": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://docs.mistral.ai/models/voxtral-tts-26-03",
+      "rates": {
+        "currency": "USD",
+        "per_million_characters": "16"
+      },
+      "reason": "The live official /v1/models catalog still binds latest to 2603 on 2026-11-01, despite a newer documentation page also naming latest at USD 13/M characters. Preserve the observed 2603 identity. Current Mistral adaptor does not implement /v1/audio/speech.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/models/voxtral-mini-tts-3-0"
+      ]
+    },
+    "voxtral-mini-tts-latest": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://docs.mistral.ai/models/voxtral-tts-26-03",
+      "rates": {
+        "currency": "USD",
+        "per_million_characters": "16"
+      },
+      "reason": "The live official /v1/models catalog still binds latest to 2603 on 2026-11-01, despite a newer documentation page also naming latest at USD 13/M characters. Preserve the observed 2603 identity. Current Mistral adaptor does not implement /v1/audio/speech.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/models/voxtral-mini-tts-3-0"
+      ]
+    },
+    "voxtral-small-2507": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
+      "rates": {
+        "currency": "USD",
+        "audio_per_minute": "0.004",
+        "per_million_tokens": {
+          "text_input": "0.1",
+          "text_output": "0.4"
+        }
+      },
+      "reason": "Aliases verified in the official model catalog. Audio duration and text tokens are billed together in chat; current audio_seconds measurement is restricted to uploaded transcription/translation files, not audio embedded in chat."
+    },
+    "voxtral-small-latest": {
+      "eligible_for_binding": false,
+      "verified_at": "2026-11-01",
+      "source_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
+      "rates": {
+        "currency": "USD",
+        "audio_per_minute": "0.004",
+        "per_million_tokens": {
+          "text_input": "0.1",
+          "text_output": "0.4"
+        }
+      },
+      "reason": "Aliases verified in the official model catalog. Audio duration and text tokens are billed together in chat; current audio_seconds measurement is restricted to uploaded transcription/translation files, not audio embedded in chat."
+    }
+  }
+}

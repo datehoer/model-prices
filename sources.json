@@ -66,6 +66,7 @@
     "models/gemma-4-31b-it": "google/gemma-4-31b-it",
     "nex-agi/Nex-N2.5-Pro": "nex-agi/nex-n2.5-pro",
     "nex-agi/Nex-N2.5-mini": "nex-agi/nex-n2.5-mini",
+    "nvidia/nemotron-3.5-super-vl:free": "nvidia/nemotron-3.5-super-vl:free",
     "qwen3.5-plus-2026-04-20": "qwen/qwen3.5-plus-20260420",
     "qwen3.7-flash": "qwen/qwen3.7-flash",
     "qwen3.8-2.4t-a95b": "qwen/qwen3.8-2.4t-a95b",
@@ -73,12 +74,14 @@
     "qwen3.8-flash": "qwen/qwen3.8-flash",
     "qwen3.8-max-0902": "qwen/qwen3.8-max-0902",
     "qwen3.8-omni-flash": "qwen/qwen3.8-omni-flash",
+    "recursive/flint-v1.0:free": "recursive/flint-v1.0:free",
     "stepfun-ai/Step-3.7-Flash": "stepfun/step-3.7-flash",
     "vanchin/deepseek-r1": "deepseek/deepseek-r1",
     "vanchin/deepseek-v3.1-terminus": "deepseek/deepseek-v3.1-terminus",
     "vanchin/deepseek-v4-pro": "deepseek/deepseek-v4-pro",
     "vanchin/deepseek-v4-pro-0813": "deepseek/deepseek-v4-pro-0813",
-    "vanchin/deepseek-v4.1-flash": "deepseek/deepseek-v4.1-flash"
+    "vanchin/deepseek-v4.1-flash": "deepseek/deepseek-v4.1-flash",
+    "xingchen-agi/xing4.0-29b-a4b:free": "xingchen-agi/xing4.0-29b-a4b:free"
   },
   "overrides": {
     "vanchin/deepseek-r1": {
@@ -290,12 +293,60 @@
       "source_model": "gemini-3.1-flash-lite-image",
       "notes": "Exact upstream alias tariff published in its ratio configuration; quota_per_unit=500000 confirmed using the public status endpoint. Existing local administrator overrides are preserved."
     },
+    "gemini-3.1-flash-tts-preview": {
+      "expression": "tier(\"standard\", p * 1 + ao * 20)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.1-flash-tts-preview",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
+    },
+    "gemini-3.5-live-translate-preview": {
+      "expression": "tier(\"standard\", ai * 3.5 + ao * 21)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.5-live-translate-preview",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
+    },
+    "gemini-3.5-transcribe": {
+      "expression": "tier(\"standard\", ai * 2 + c * 12)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.5-transcribe",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
+    },
+    "gemini-3.5-transcribe-live": {
+      "expression": "tier(\"standard\", ai * 3.5 + c * 21)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.5-transcribe-live",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
+    },
     "gemini-robotics-er-1.6-preview": {
       "expression": "tier(\"upstream\", p * 1 + c * 5)",
       "unit": "token",
       "source_url": "https://fastapi.aabao.top/api/ratio_config",
       "source_model": "gemini-robotics-er-1.6-preview",
       "notes": "Exact upstream alias tariff published in its ratio configuration; quota_per_unit=500000 confirmed using the public status endpoint. Existing local administrator overrides are preserved."
+    },
+    "gemini-robotics-er-2-preview": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5 + cr * 0.1) : tier(\"standard\", p * 2 + c * 10 + cr * 0.2)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-robotics-er-2-preview",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "gemini-robotics-er-2-streaming-preview": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5) : tier(\"standard\", p * 2 + c * 10)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-robotics-er-2-streaming-preview",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
     },
     "gemma4:31b": {
       "expression": "tier(\"cloud\", p * 0.14 + c * 0.4 + cr * 0.05)",
@@ -332,6 +383,17 @@
       "source_model": "gpt-4o-mini-transcribe-2025-12-15",
       "notes": "Standard rates from official OpenAI documentation; token modalities remain separate."
     },
+    "gpt-4o-mini-tts-2025-12-15": {
+      "expression": "tier(\"standard\", p * 0.6 + ao * 12)",
+      "unit": "token",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-4o-mini-tts",
+      "source_model": "gpt-4o-mini-tts-2025-12-15",
+      "verified_at": "2026-11-01",
+      "notes": "USD per million text-input and audio-output tokens. The December 15 release explicitly retains the prior snapshot tariff. Speech responses do not expose exact audio token usage in every format; the current host estimates audio tokens from output duration. This expression is a token tariff, not a fixed per-minute or character price. Announced shutdown January 6, 2027.",
+      "evidence_urls": [
+        "https://developers.openai.com/blog/updates-audio-models"
+      ]
+    },
     "gpt-4o-transcribe-diarize": {
       "expression": "tier(\"standard\", p * 2.5 + c * 10)",
       "unit": "token",
@@ -345,6 +407,14 @@
       "source_url": "https://fastapi.aabao.top/api/ratio_config",
       "source_model": "gpt-5.6",
       "notes": "Exact upstream alias tariff published in its ratio configuration; quota_per_unit=500000 confirmed using the public status endpoint. Existing local administrator overrides are preserved."
+    },
+    "gpt-6.1-terra": {
+      "expression": "len <= 272000 ? tier(\"standard\", p * 1 + c * 5 + cr * 0.05 + cc * 1.25 + cc12h * 2.5) : tier(\"long_context\", p * 2 + c * 7.5 + cr * 0.1 + cc * 2.5 + cc12h * 5)",
+      "unit": "token",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+      "source_model": "gpt-6.1-terra",
+      "verified_at": "2026-11-01",
+      "notes": "Official Standard/global USD per million tokens. More than 272K input tokens changes the full-request tariff. cc is the published 30-minute write; cc12h is the 12-hour write. Batch/Flex, Fast and regional processing are separate service tariffs. This is the native OpenAI list price, not a reseller cost quote."
     },
     "gpt-audio": {
       "expression": "tier(\"standard\", p * 2.5 + c * 10 + ai * 32 + ao * 64)",
@@ -366,6 +436,30 @@
       "source_url": "https://developers.openai.com/api/docs/models/gpt-audio",
       "source_model": "gpt-audio-2025-08-28",
       "notes": "Standard rates from official OpenAI documentation; token modalities remain separate."
+    },
+    "gpt-audio-mini": {
+      "expression": "tier(\"standard\", p * 0.6 + c * 2.4 + ai * 10 + ao * 20)",
+      "unit": "token",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "source_model": "gpt-audio-mini",
+      "verified_at": "2026-11-01",
+      "notes": "Standard/global USD per million tokens; text and audio are priced separately. The official model page and December 15 release notes identify this snapshot and unchanged pricing. Deprecated; announced shutdown January 20, 2027. No replacement model is inferred.",
+      "evidence_urls": [
+        "https://developers.openai.com/api/docs/models/gpt-audio-mini",
+        "https://developers.openai.com/blog/updates-audio-models"
+      ]
+    },
+    "gpt-audio-mini-2025-12-15": {
+      "expression": "tier(\"standard\", p * 0.6 + c * 2.4 + ai * 10 + ao * 20)",
+      "unit": "token",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "source_model": "gpt-audio-mini-2025-12-15",
+      "verified_at": "2026-11-01",
+      "notes": "Standard/global USD per million tokens; text and audio are priced separately. The official model page and December 15 release notes identify this snapshot and unchanged pricing. Deprecated; announced shutdown January 20, 2027. No replacement model is inferred.",
+      "evidence_urls": [
+        "https://developers.openai.com/api/docs/models/gpt-audio-mini",
+        "https://developers.openai.com/blog/updates-audio-models"
+      ]
     },
     "gpt-image-2-all": {
       "expression": "tier(\"upstream\", fixed(0.007374631268)) * image_count",
@@ -416,6 +510,30 @@
       "source_model": "gpt-realtime-2025-08-28",
       "notes": "Standard rates from official OpenAI documentation; token modalities remain separate."
     },
+    "gpt-realtime-mini": {
+      "expression": "tier(\"standard\", p * 0.6 + c * 2.4 + cr * 0.06 + img * 0.8 + img_cr * 0.08 + ai * 10 + ai_cr * 0.3 + ao * 20)",
+      "unit": "token",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "source_model": "gpt-realtime-mini",
+      "verified_at": "2026-11-01",
+      "notes": "Standard/global USD per million tokens. Text/image/audio input and all three cache-read categories stay separate. The December 15 snapshot has the same official tariff. Deprecated; announced shutdown January 20, 2027. Requires modality and cached-modality usage from the Realtime protocol.",
+      "evidence_urls": [
+        "https://developers.openai.com/api/docs/models/gpt-realtime-mini",
+        "https://developers.openai.com/blog/updates-audio-models"
+      ]
+    },
+    "gpt-realtime-mini-2025-12-15": {
+      "expression": "tier(\"standard\", p * 0.6 + c * 2.4 + cr * 0.06 + img * 0.8 + img_cr * 0.08 + ai * 10 + ai_cr * 0.3 + ao * 20)",
+      "unit": "token",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "source_model": "gpt-realtime-mini-2025-12-15",
+      "verified_at": "2026-11-01",
+      "notes": "Standard/global USD per million tokens. Text/image/audio input and all three cache-read categories stay separate. The December 15 snapshot has the same official tariff. Deprecated; announced shutdown January 20, 2027. Requires modality and cached-modality usage from the Realtime protocol.",
+      "evidence_urls": [
+        "https://developers.openai.com/api/docs/models/gpt-realtime-mini",
+        "https://developers.openai.com/blog/updates-audio-models"
+      ]
+    },
     "gpt-transcribe": {
       "expression": "tier(\"minute\", usd(audio_seconds / 60 * 0.0045))",
       "unit": "measured",
@@ -465,6 +583,17 @@
       "source_model": "kimi-k2.7-code-highspeed",
       "notes": "Current official CNY per million token price verified on 2026-10-13; CNY converted at configured USDExchangeRate=6.78. Alibaba contracts are Beijing region. Unpublished cache categories are omitted. Kimi K2.7 Code HighSpeed official cache read rate is CNY 2.60/M."
     },
+    "kimi/kimi-k2.7-code-highspeed": {
+      "expression": "tier(\"beijing\", p * 1.917404129794 + c * 7.964601769912 + cr * 0.383480825959)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "kimi/kimi-k2.7-code-highspeed",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Moonshot-hosted route in Model Studio. Implicit cache reads use the documented default 20% input rate; this exact model is listed as supported and is not a listed exception. No explicit cache-write contract is published for it.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ]
+    },
     "magistral-small-latest": {
       "expression": "tier(\"standard\", p * 0.15 + cr * 0.015 + c * 0.6)",
       "unit": "token",
@@ -507,6 +636,14 @@
       "source_model": "midjourney",
       "notes": "Published upstream CNY display tariff (quota_display_type=CNY, usd_exchange_rate=1, quota_per_unit=500000), converted to this gateway USD expression units at its configured CNY/USD rate 6.78."
     },
+    "minimax-m3.1-flash": {
+      "expression": "tier(\"ollama_list\", p * 0.15 + cr * 0.015 + c * 0.6)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/minimax-m3.1-flash",
+      "source_model": "minimax-m3.1-flash",
+      "verified_at": "2026-11-01",
+      "notes": "Official Ollama model page publishes these exact input/cached-input/output USD per million token prices and uses this exact ID in its hosted API example. This is the Ollama published token tariff; no subscription entitlement or unpublished cache-write rate is inferred."
+    },
     "ministral-14b-latest": {
       "expression": "tier(\"standard\", p * 0.2 + cr * 0.02 + c * 0.2)",
       "unit": "token",
@@ -534,6 +671,17 @@
       "source_url": "https://ollama.com/pricing",
       "source_model": "mistral-large-3:675b",
       "notes": "Ollama Cloud pay-as-you-go prices per million tokens, not local inference or a zero-token subscription assumption. Exact size suffixes correspond to the registered cloud models."
+    },
+    "mistral-large-4": {
+      "expression": "tier(\"ollama_list\", p * 0.7 + cr * 0.07 + c * 2.1)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/mistral-large-4",
+      "source_model": "mistral-large-4",
+      "verified_at": "2026-11-01",
+      "notes": "Official Ollama model page publishes these exact input/cached-input/output USD per million token prices and uses this exact ID in its hosted API example. This is the Ollama published token tariff; no subscription entitlement or unpublished cache-write rate is inferred.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/models/mistral-large-4-0"
+      ]
     },
     "mistral-medium": {
       "expression": "tier(\"standard\", p * 1.5 + cr * 0.15 + c * 7.5)",
@@ -570,6 +718,30 @@
       "source_model": "mistral-ocr-2512",
       "notes": "Official USD 2/1000 standard pages, USD 3/1000 annotated pages. Aliases confirmed by configured official model catalog. /v1/ocr page meter required. No token approximation. Documents require explicit page selection, normalized and limited to 1000; images reserve one page before upstream, exact pages_processed used for settlement; unknown usage retains reservation. Standard realtime tariff, not batch discount."
     },
+    "mistral-ocr-4": {
+      "expression": "param(\"document_annotation_format\") != nil || param(\"bbox_annotation_format\") != nil ? tier(\"annotated\", usd(ocr_pages * 0.005)) : tier(\"standard\", usd(ocr_pages * 0.004))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/ocr-4-1",
+      "source_model": "mistral-ocr-4-1",
+      "verified_at": "2026-11-01",
+      "notes": "Official USD 4 per 1000 standard pages, USD 5 per 1000 annotated pages. Exact aliases confirmed by the official /v1/models catalog on 2026-11-01. Requires native /v1/ocr page measurement; document page selections must be explicit and bounded. No token approximation or batch discount."
+    },
+    "mistral-ocr-4-1": {
+      "expression": "param(\"document_annotation_format\") != nil || param(\"bbox_annotation_format\") != nil ? tier(\"annotated\", usd(ocr_pages * 0.005)) : tier(\"standard\", usd(ocr_pages * 0.004))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/ocr-4-1",
+      "source_model": "mistral-ocr-4-1",
+      "verified_at": "2026-11-01",
+      "notes": "Official USD 4 per 1000 standard pages, USD 5 per 1000 annotated pages. Exact aliases confirmed by the official /v1/models catalog on 2026-11-01. Requires native /v1/ocr page measurement; document page selections must be explicit and bounded. No token approximation or batch discount."
+    },
+    "mistral-ocr-latest": {
+      "expression": "param(\"document_annotation_format\") != nil || param(\"bbox_annotation_format\") != nil ? tier(\"annotated\", usd(ocr_pages * 0.005)) : tier(\"standard\", usd(ocr_pages * 0.004))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/ocr-4-1",
+      "source_model": "mistral-ocr-4-1",
+      "verified_at": "2026-11-01",
+      "notes": "Official USD 4 per 1000 standard pages, USD 5 per 1000 annotated pages. Exact aliases confirmed by the official /v1/models catalog on 2026-11-01. Requires native /v1/ocr page measurement; document page selections must be explicit and bounded. No token approximation or batch discount."
+    },
     "mistral-vibe-cli-fast": {
       "expression": "tier(\"standard\", p * 0.15 + cr * 0.015 + c * 0.6)",
       "unit": "token",
@@ -598,6 +770,150 @@
       "source_model": "mistralai/Mistral-Large-Instruct-2407",
       "notes": "Exclusive ModelScope API-Inference route, distinct from paid API-Provider. Registered ID verified in the live /v1/models catalog. Explicit free service tariff within provider quotas; quota exhaustion still follows provider limits."
     },
+    "models/gemini-2.5-flash-image": {
+      "expression": "tier(\"standard\", p * 0.3 + c * 2.5 + img_o * 30)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-2.5-flash-image",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Text/thinking output and image output use different rates; per-image estimates in the docs are not substituted for actual image tokens."
+    },
+    "models/gemini-2.5-flash-preview-tts": {
+      "expression": "tier(\"standard\", p * 0.5 + ao * 10)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-2.5-flash-preview-tts",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter."
+    },
+    "models/gemini-2.5-pro-preview-tts": {
+      "expression": "tier(\"standard\", p * 1 + ao * 20)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-2.5-pro-preview-tts",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter."
+    },
+    "models/gemini-3-pro-image": {
+      "expression": "tier(\"standard\", p * 2 + c * 12 + img_o * 120)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3-pro-image",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Text/thinking output and image output use different rates; per-image estimates in the docs are not substituted for actual image tokens."
+    },
+    "models/gemini-3.1-flash-image": {
+      "expression": "tier(\"standard\", p * 0.5 + c * 3 + img_o * 60)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.1-flash-image",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Text/thinking output and image output use different rates; per-image estimates in the docs are not substituted for actual image tokens."
+    },
+    "models/gemini-3.1-flash-lite-image": {
+      "expression": "tier(\"standard\", p * 0.25 + c * 1.5 + img_o * 30)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.1-flash-lite-image",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Text/thinking output and image output use different rates; per-image estimates in the docs are not substituted for actual image tokens."
+    },
+    "models/gemini-3.1-flash-tts-preview": {
+      "expression": "tier(\"standard\", p * 1 + ao * 20)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.1-flash-tts-preview",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
+    },
+    "models/gemini-3.5-live-translate-preview": {
+      "expression": "tier(\"standard\", ai * 3.5 + ao * 21)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.5-live-translate-preview",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
+    },
+    "models/gemini-3.5-transcribe": {
+      "expression": "tier(\"standard\", ai * 2 + c * 12)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.5-transcribe",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
+    },
+    "models/gemini-3.5-transcribe-live": {
+      "expression": "tier(\"standard\", ai * 3.5 + c * 21)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.5-transcribe-live",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
+    },
+    "models/gemini-3.8-flash-lite-tts": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 6) : tier(\"standard\", p * 1 + ao * 12)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.8-flash-lite-tts",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "models/gemini-3.8-flash-tts": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 9) : tier(\"standard\", p * 1 + ao * 18)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.8-flash-tts",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "models/gemini-4-argon": {
+      "expression": "now() < date(\"2026-12-01T00:00:00Z\") ? tier(\"introductory\", p * 2 + c * 10 + cr * 0.1) : tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-4-argon",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2026-12-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "models/gemini-embedding-001": {
+      "expression": "tier(\"standard\", p * 0.15)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-embedding-001",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Input-only text embedding tariff; no synthetic completion price."
+    },
+    "models/gemini-nano-banana-2.1": {
+      "expression": "tier(\"standard\", p * 1.5 + c * 7.5 + img_o * 30)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-nano-banana-2.1",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Text/thinking output and image output use different rates; per-image estimates in the docs are not substituted for actual image tokens."
+    },
+    "models/gemini-robotics-er-2-preview": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5 + cr * 0.1) : tier(\"standard\", p * 2 + c * 10 + cr * 0.2)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-robotics-er-2-preview",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "models/gemini-robotics-er-2-streaming-preview": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5) : tier(\"standard\", p * 2 + c * 10)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-robotics-er-2-streaming-preview",
+      "verified_at": "2026-11-01",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "muse-spark-open": {
+      "expression": "tier(\"ollama_list\", p * 1.25 + cr * 0.15 + c * 4.25)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/muse-spark-open",
+      "source_model": "muse-spark-open",
+      "verified_at": "2026-11-01",
+      "notes": "Official Ollama model page publishes these exact input/cached-input/output USD per million token prices and uses this exact ID in its hosted API example. This is the Ollama published token tariff; no subscription entitlement or unpublished cache-write rate is inferred."
+    },
     "nemotron-3-nano:30b": {
       "expression": "tier(\"cloud\", p * 0.06 + c * 0.24)",
       "unit": "token",
@@ -625,6 +941,30 @@
       "source_url": "https://www.modelscope.cn/docs/model-service/API-Inference/intro",
       "source_model": "opencompass/CompassJudger-1-32B-Instruct",
       "notes": "Exclusive ModelScope API-Inference route, distinct from paid API-Provider. Registered ID verified in the live /v1/models catalog. Explicit free service tariff within provider quotas; quota exhaustion still follows provider limits."
+    },
+    "qwen-audio-3.0-realtime-flash": {
+      "expression": "tier(\"beijing\", p * 0.221238938053 + ai * 0.884955752212 + c * 0.663716814159 + ao * 1.769911504425)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen-audio-3.0-realtime-flash",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Text and audio input/output are distinct token categories. Requires native realtime usage; this data entry does not enable that protocol."
+    },
+    "qwen-audio-3.0-realtime-plus": {
+      "expression": "tier(\"beijing\", p * 0.737463126844 + ai * 5.899705014749 + c * 5.899705014749 + ao * 22.12389380531)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen-audio-3.0-realtime-plus",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Text and audio input/output are distinct token categories. Requires native realtime usage; this data entry does not enable that protocol."
+    },
+    "qwen-audio-3.1-realtime-plus": {
+      "expression": "tier(\"beijing\", p * 0.737463126844 + ai * 5.899705014749 + c * 5.899705014749 + ao * 22.12389380531)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen-audio-3.1-realtime-plus",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Text and audio input/output are distinct token categories. Requires native realtime usage; this data entry does not enable that protocol."
     },
     "qwen-deep-research-2025-12-15": {
       "expression": "tier(\"beijing_1\", p * 11.65191740413 + c * 34.808259587021)",
@@ -710,6 +1050,30 @@
       "source_model": "qwen-plus-2025-01-25",
       "notes": "Beijing region, public list prices, CNY converted at the gateway configured USDExchangeRate=6.78; existing administrator prices are preserved. Cache reference: https://help.aliyun.com/zh/model-studio/context-cache"
     },
+    "qwen-plus-2025-04-28": {
+      "expression": "tier(\"beijing\", p * 0.117994100295 + c * (param(\"enable_thinking\") == true ? 1.17994100295 : 0.294985250737))",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen-plus-2025-04-28",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. No context tiers for these snapshots. Thinking and non-thinking completion prices differ. These exact snapshots are absent from the current cache support list, so no cache discount is guessed."
+    },
+    "qwen-plus-2025-07-14": {
+      "expression": "tier(\"beijing\", p * 0.117994100295 + c * (param(\"enable_thinking\") == true ? 1.17994100295 : 0.294985250737))",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen-plus-2025-07-14",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. No context tiers for these snapshots. Thinking and non-thinking completion prices differ. These exact snapshots are absent from the current cache support list, so no cache discount is guessed."
+    },
+    "qwen-plus-2025-12-01": {
+      "expression": "len <= 128000 ? tier(\"beijing_1\", p * 0.117994100295 + c * (param(\"enable_thinking\") == true ? 1.17994100295 : 0.294985250737)) : len <= 256000 ? tier(\"beijing_2\", p * 0.353982300885 + c * (param(\"enable_thinking\") == true ? 3.53982300885 : 2.949852507375)) : tier(\"beijing_3\", p * 0.70796460177 + c * (param(\"enable_thinking\") == true ? 9.439528023599 : 7.079646017699))",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen-plus-2025-12-01",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Full-request tiers at 128K and 256K input tokens. Thinking completion prices are CNY 8/24/64; non-thinking CNY 2/20/48. No unpublished cache category is added."
+    },
     "qwen-vl-ocr-2025-11-20": {
       "expression": "tier(\"beijing_1\", p * 0.044247787611 + c * 0.073746312684)",
       "unit": "token",
@@ -717,12 +1081,52 @@
       "source_model": "qwen-vl-ocr-2025-11-20",
       "notes": "Beijing region, public list prices, CNY converted at the gateway configured USDExchangeRate=6.78; existing administrator prices are preserved. Cache reference: https://help.aliyun.com/zh/model-studio/context-cache"
     },
+    "qwen3-livetranslate-flash": {
+      "expression": "tier(\"beijing\", ai * 1.474926253687 + img * 0.589970501475 + c * 1.474926253687 + ao * 5.899705014749)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen3-livetranslate-flash",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Published input modalities are audio and image; output modalities are text and audio. No text-input price is invented. Requires the native translation protocol and complete modality usage; not an ordinary text-completion tariff."
+    },
+    "qwen3-livetranslate-flash-2025-12-01": {
+      "expression": "tier(\"beijing\", ai * 1.474926253687 + img * 0.589970501475 + c * 1.474926253687 + ao * 5.899705014749)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen3-livetranslate-flash-2025-12-01",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Published input modalities are audio and image; output modalities are text and audio. No text-input price is invented. Requires the native translation protocol and complete modality usage; not an ordinary text-completion tariff."
+    },
+    "qwen3-omni-flash-realtime-2025-09-15": {
+      "expression": "tier(\"beijing\", p * 0.324483775811 + ai * 2.787610619469 + img * 0.575221238938 + c * (ao > 0 ? 0 : (ai > 0 || img > 0 ? 2.241887905605 : 1.22418879056)) + ao * 11.076696165192)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen3-omni-flash-realtime-2025-09-15",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Text-only input and multimodal input have different text-output prices. When output contains audio, the official table bills only audio output; text output then has no additional charge. Image input has its own tariff. Requires native realtime modality usage."
+    },
     "qwen3.5-flash-2026-02-23": {
       "expression": "len <= 128000 ? tier(\"beijing_1\", p * 0.029498525074 + c * 0.294985250737) : len <= 256000 ? tier(\"beijing_2\", p * 0.117994100295 + c * 1.17994100295) : tier(\"beijing_3\", p * 0.176991150442 + c * 1.769911504425)",
       "unit": "token",
       "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "source_model": "qwen3.5-flash-2026-02-23",
       "notes": "Beijing region, public list prices, CNY converted at the gateway configured USDExchangeRate=6.78; existing administrator prices are preserved. Cache reference: https://help.aliyun.com/zh/model-studio/context-cache"
+    },
+    "qwen3.5-livetranslate-flash-realtime": {
+      "expression": "tier(\"beijing\", ai * 5.899705014749 + img * 0.486725663717 + c * 14.749262536873 + ao * 23.598820058997)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen3.5-livetranslate-flash-realtime",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Published input modalities are audio and image; output modalities are text and audio. No text-input price is invented. Requires the native translation protocol and complete modality usage; not an ordinary text-completion tariff."
+    },
+    "qwen3.5-livetranslate-flash-realtime-2026-05-19": {
+      "expression": "tier(\"beijing\", ai * 5.899705014749 + img * 0.486725663717 + c * 14.749262536873 + ao * 23.598820058997)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen3.5-livetranslate-flash-realtime-2026-05-19",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Published input modalities are audio and image; output modalities are text and audio. No text-input price is invented. Requires the native translation protocol and complete modality usage; not an ordinary text-completion tariff."
     },
     "qwen3.5-ocr": {
       "expression": "tier(\"beijing_1\", p * 0.073746312684 + c * 0.294985250737)",
@@ -857,6 +1261,14 @@
       "source_model": "qwen3.7-text-rerank",
       "notes": "Input-only token billing. Beijing region; CNY per million tokens / 6.78."
     },
+    "qwen3.8-livetranslate-flash-realtime": {
+      "expression": "tier(\"beijing\", ai * 5.899705014749 + img * 0.486725663717 + c * 14.749262536873 + ao * 23.598820058997)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen3.8-livetranslate-flash-realtime",
+      "verified_at": "2026-11-01",
+      "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Published input modalities are audio and image; output modalities are text and audio. No text-input price is invented. Requires the native translation protocol and complete modality usage; not an ordinary text-completion tariff."
+    },
     "qwen3.8-max": {
       "expression": "tier(\"upstream\", p * 12 + c * 36)",
       "unit": "token",
@@ -912,6 +1324,22 @@
       "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "source_model": "vanchin/deepseek-v3.2-think",
       "notes": "Beijing region, public list prices, CNY converted at the gateway configured USDExchangeRate=6.78; existing administrator prices are preserved. Cache reference: https://help.aliyun.com/zh/model-studio/context-cache"
+    },
+    "voxtral-mini-2602": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.003))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
+      "source_model": "voxtral-mini-2602",
+      "verified_at": "2026-11-01",
+      "notes": "Official USD 0.003 per minute of uploaded audio. Exact alias confirmed by the official /v1/models catalog on 2026-11-01. File transcription only; the host requires a measurable upload before a paid upstream request. Not compatible with realtime streaming. Deprecated October 31, 2026; announced retirement April 30, 2027."
+    },
+    "voxtral-mini-latest": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.003))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
+      "source_model": "voxtral-mini-2602",
+      "verified_at": "2026-11-01",
+      "notes": "Official USD 0.003 per minute of uploaded audio. Exact alias confirmed by the official /v1/models catalog on 2026-11-01. File transcription only; the host requires a measurable upload before a paid upstream request. Not compatible with realtime streaming. Deprecated October 31, 2026; announced retirement April 30, 2027."
     },
     "whisper-large-v3-turbo": {
       "expression": "tier(\"hour\", usd(max(audio_seconds, 10) / 3600 * 0.04))",

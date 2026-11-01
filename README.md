@@ -33,8 +33,37 @@ The ordinary upstream-sync panel can also import this URL as a static price sour
 
 https://raw.githubusercontent.com/datehoer/model-prices/main/newapi-pricing.json
 
+`price-references.json` retains verified vendor tariffs that cannot yet be imported
+as complete billing expressions. Every entry has `eligible_for_binding: false` and
+explains the missing meter, protocol, model identity, or retirement issue. Generation
+never reads this file; these figures are not fallback prices. In particular, live
+minutes, music tracks, document/video modalities and first-use voice-cloning fees
+must not be approximated with unrelated token or file meters.
+
+Each new manual contract records its verification date and exact source model.
+Google's `models/` names are explicit resource-name bindings, as documented by its
+[Models API](https://ai.google.dev/api/models). Native list prices do not assert a
+reseller's purchase cost. Alibaba contracts retain the existing fixed conversion
+policy of 6.78 CNY/USD, rather than implying a live foreign-exchange quote.
+Scheduled Google introductory prices use the billing engine's `now()` and `date()`
+builtins with explicit UTC date boundaries, so the published later rate applies
+without waiting for a catalog refresh. Non-Standard service tiers, tool surcharges
+and cache-storage time remain separate billing items.
+
 Validate locally with `python3 -m unittest discover -s scripts -p 'test_*.py'`, then
 run `python3 scripts/update_prices.py`. The original `prices.json` remains independent.
+
+For integration validation, run from a compatible New API source checkout:
+
+```sh
+go run /path/to/model-prices/scripts/check_newapi_catalog.go /path/to/model-prices
+```
+
+This compiles the complete catalog with the real billing engine and checks the
+monetary examples in `scripts/pricing_cases.json`, including cache categories,
+context thresholds, thinking mode, image/audio tokens, OCR annotations and both
+sides of scheduled price changes. It makes no model/API/database requests. A
+successful price check does not establish that every protocol or model is available.
 
 Measured audio/file and speech contracts use `audio_seconds` and `text_chars`.
 `usd(value)` expresses a physical-unit charge directly in dollars, e.g.
