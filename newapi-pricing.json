@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "success": true,
-  "generated_at": "2026-11-01T06:50:56.175817+00:00",
+  "generated_at": "2026-11-01T06:55:47.925350+00:00",
   "units": "Token coefficients: USD per million tokens; fixed/task amounts: USD; OpenRouter source prices: USD per token",
   "data": {
     "billing_mode": {
@@ -267,7 +267,7 @@
       "ZHIPU/GLM-5.1": "tier(\"standard\", p * 1.4 + c * 4.4 + cr * 0.26)",
       "ZHIPU/GLM-5.2": "tier(\"standard\", p * 0.006 + c * 6.8 + cr * 0.005)",
       "ZHIPU/GLM-5.3": "tier(\"standard\", p * 0.0699 + c * 1.4 + cr * 0.0689)",
-      "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.0088 + c * 0.1821 + cr * 0.0088)",
+      "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.0163 + c * 0.1821 + cr * 0.0163)",
       "ZHIPU/GLM-5.3-FlashX": "tier(\"standard\", p * 0.37 + c * 1.25 + cr * 0.09)",
       "ZhipuAI/GLM-4.7-Flash": "tier(\"standard\", p * 0.0605 + c * 0.4)",
       "ZhipuAI/GLM-5.2": "tier(\"standard\", p * 0.006 + c * 6.8 + cr * 0.005)",
@@ -285,7 +285,7 @@
       "gemini-3.7-flash": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
       "glm-5.2": "tier(\"standard\", p * 0.006 + c * 6.8 + cr * 0.005)",
       "glm-5.3": "tier(\"standard\", p * 0.0699 + c * 1.4 + cr * 0.0689)",
-      "glm-5.3-flash": "tier(\"standard\", p * 0.0088 + c * 0.1821 + cr * 0.0088)",
+      "glm-5.3-flash": "tier(\"standard\", p * 0.0163 + c * 0.1821 + cr * 0.0163)",
       "glm-5.3-prime": "tier(\"standard\", p * 2.8 + c * 8.8 + cr * 0.56)",
       "gpt-5.6-luna": "len < 272000 ? tier(\"standard\", p * 0.2 + c * 1.2 + cr * 0.02 + cc * 0.25) : tier(\"context_272000\", p * 0.4 + c * 1.8 + cr * 0.04 + cc * 0.5)",
       "gpt-5.6-sol": "len < 272000 ? tier(\"standard\", p * 4 + c * 20 + cr * 0.4 + cc * 5) : tier(\"context_272000\", p * 8 + c * 30 + cr * 0.8 + cc * 10)",
@@ -293,7 +293,7 @@
       "gpt-6-luna": "len < 272000 ? tier(\"standard\", p * 0.1 + c * 0.5 + cr * 0.01 + cc * 0.125) : tier(\"context_272000\", p * 0.2 + c * 0.75 + cr * 0.02 + cc * 0.25)",
       "gpt-6-sol": "len < 272000 ? tier(\"standard\", p * 2 + c * 10 + cr * 0.2 + cc * 2.5) : tier(\"context_272000\", p * 4 + c * 15 + cr * 0.4 + cc * 5)",
       "gpt-6.1-sol": "len < 272000 ? tier(\"standard\", p * 2 + c * 10 + cr * 0.1 + cc * 2.5) : tier(\"context_272000\", p * 4 + c * 15 + cr * 0.2 + cc * 5)",
-      "gpt-oss:120b": "tier(\"standard\", p * 0.022 + c * 0.082)",
+      "gpt-oss:120b": "tier(\"standard\", p * 0.029 + c * 0.109)",
       "gpt-oss:20b": "tier(\"standard\", p * 0.03 + c * 0.13 + cr * 0.03)",
       "grok-4.20-multi-agent": "len < 200000 ? tier(\"standard\", p * 1.25 + c * 2.5 + cr * 0.2) : tier(\"context_200000\", p * 2.5 + c * 5 + cr * 0.4)",
       "grok-4.5": "len < 200000 ? tier(\"standard\", p * 2 + c * 6 + cr * 0.3) : tier(\"context_200000\", p * 4 + c * 12 + cr * 0.6)",
@@ -590,9 +590,9 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3-flash",
       "pricing": {
-        "prompt": "0.0000000088",
+        "prompt": "0.0000000163",
         "completion": "0.0000001821",
-        "input_cache_read": "0.0000000088"
+        "input_cache_read": "0.0000000163"
       }
     },
     "ZHIPU/GLM-5.3-FlashX": {
@@ -797,9 +797,9 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3-flash",
       "pricing": {
-        "prompt": "0.0000000088",
+        "prompt": "0.0000000163",
         "completion": "0.0000001821",
-        "input_cache_read": "0.0000000088"
+        "input_cache_read": "0.0000000163"
       }
     },
     "glm-5.3-prime": {
@@ -935,8 +935,8 @@
       "source": "openrouter",
       "source_model": "openai/gpt-oss-120b",
       "pricing": {
-        "prompt": "0.000000022",
-        "completion": "0.000000082"
+        "prompt": "0.000000029",
+        "completion": "0.000000109"
       }
     },
     "gpt-oss:20b": {
