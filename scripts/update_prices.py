@@ -94,9 +94,28 @@ def expression(pricing, model_id=""):
     return result
 
 
-def generate(sources, catalog):
+def previous_openrouter_price(previous, local, source):
+    if not previous or previous.get("success") is not True or previous.get("schema_version") not in (1, 2):
+        raise ValueError(f"{local}: {source} is absent and has no verified previous price")
+    old = previous.get("source_metadata", {}).get(local, {})
+    if old.get("source") != "openrouter" or old.get("source_model") != source:
+        raise ValueError(f"{local}: {source} is absent and has no verified previous price")
+    data = previous.get("data", {})
+    price = old.get("pricing", {})
+    if (data.get("billing_mode", {}).get(local) != "tiered_expr" or
+            data.get("billing_expr", {}).get(local) != expression(price, local + " " + source)):
+        raise ValueError(f"{local}: previous price is inconsistent")
+    verified = old.get("last_verified_at", previous.get("generated_at", ""))
+    if not verified or datetime.fromisoformat(verified).utcoffset() is None:
+        raise ValueError(f"{local}: previous price has no verification timestamp")
+    return price, verified
+
+
+def generate(sources, catalog, previous=None):
     if not isinstance(sources.get("models"), dict) or not sources["models"]:
         raise ValueError("explicit model bindings are required")
+    if not catalog:
+        raise ValueError("upstream catalog is empty")
     expressions, metadata = {}, {}
     overrides = sources.get("overrides", {})
     for local, source in sorted(sources["models"].items()):
@@ -104,11 +123,19 @@ def generate(sources, catalog):
             raise ValueError("invalid local model ID")
         if not isinstance(source, str) or "/" not in source or source.strip() != source:
             raise ValueError("invalid OpenRouter model ID")
-        price = overrides[local] if local in overrides else catalog[source]["pricing"]
+        retained = None
+        if local in overrides:
+            price = overrides[local]
+        elif source in catalog:
+            price = catalog[source]["pricing"]
+        else:
+            price, retained = previous_openrouter_price(previous, local, source)
         # Claude cache categories are mandatory even for an opaque local alias.
         expressions[local] = expression(price, local + " " + source)
         metadata[local] = {"source": "manual" if local in overrides else "openrouter",
                            "source_model": source, "pricing": price}
+        if retained is not None:
+            metadata[local].update(availability="missing_from_upstream", last_verified_at=retained)
     unknown = set(overrides) - set(sources["models"])
     if unknown:
         raise ValueError("override has no explicit model binding")
@@ -148,13 +175,18 @@ def main():
         if model["id"] in catalog:
             raise ValueError("duplicate upstream model ID")
         catalog[model["id"]] = model
-    result = generate(sources, catalog)
-    # Complete generation must succeed before replacing the last good artifact.
     target = root / "newapi-pricing.json"
+    previous = json.loads(target.read_text()) if target.is_file() else None
+    result = generate(sources, catalog, previous)
+    # Complete generation must succeed before replacing the last good artifact.
     pending = target.with_suffix(".json.tmp")
     pending.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
     pending.replace(target)
-    print(f"Generated {len(result['data']['billing_expr'])} complete model prices")
+    retained = [name for name, item in result["source_metadata"].items()
+                if item.get("availability") == "missing_from_upstream"]
+    print(f"Generated {len(result['data']['billing_expr'])} model prices ({len(retained)} retained)")
+    if retained:
+        print("Missing from OpenRouter, retained previous verified prices: " + ", ".join(retained))
 
 
 if __name__ == "__main__":

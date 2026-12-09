@@ -14,8 +14,11 @@ categories across tiers and unsupported override conditions reject generation.
 
 Edit `sources.json` to explicitly map local model IDs to OpenRouter IDs. No aliases are
 inferred. Optional `overrides` use the same pricing fields as OpenRouter (USD per token)
-and override that model's upstream price. Missing or invalid prices fail the generation;
-the last good catalog stays available. Existing unrelated models are not imported.
+and override that model's upstream price. If an OpenRouter ID disappears, the generator
+retains the last verified tariff for the exact same binding and marks it
+`missing_from_upstream` with `last_verified_at`. An empty upstream catalog, invalid current
+pricing, or a missing ID with no verified prior tariff fails generation. Existing unrelated
+models are not imported.
 
 Verified vendor-specific prices can also be maintained in `sources.json` under
 `contracts`. Each explicit local ID requires an `expression`, `unit` (`token`,

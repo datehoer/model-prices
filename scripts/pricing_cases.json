@@ -849,5 +849,334 @@
       "C": 1000
     },
     "expected_usd": 0.00287
+  },
+  {
+    "name": "gpt-6.2-astra December rate short",
+    "model": "gpt-6.2-astra",
+    "tokens": {
+      "P": 100000,
+      "C": 100000,
+      "CR": 10000,
+      "CC": 10000,
+      "CC12h": 10000,
+      "Len": 272000
+    },
+    "expected_usd": 5.104
+  },
+  {
+    "name": "gpt-6.2-astra December rate long",
+    "model": "gpt-6.2-astra",
+    "tokens": {
+      "P": 100000,
+      "C": 100000,
+      "CR": 10000,
+      "CC": 10000,
+      "CC12h": 10000,
+      "Len": 272001
+    },
+    "expected_usd": 8.208
+  },
+  {
+    "name": "gpt-6.2-sol December rate short",
+    "model": "gpt-6.2-sol",
+    "tokens": {
+      "P": 100000,
+      "C": 100000,
+      "CR": 10000,
+      "CC": 10000,
+      "CC12h": 10000,
+      "Len": 272000
+    },
+    "expected_usd": 1.276
+  },
+  {
+    "name": "gpt-6.2-sol December rate long",
+    "model": "gpt-6.2-sol",
+    "tokens": {
+      "P": 100000,
+      "C": 100000,
+      "CR": 10000,
+      "CC": 10000,
+      "CC12h": 10000,
+      "Len": 272001
+    },
+    "expected_usd": 2.052
+  },
+  {
+    "name": "claude-fable-5-2 December rate cache mix",
+    "model": "claude-fable-5-2",
+    "tokens": {
+      "P": 1000,
+      "C": 100,
+      "CR": 500,
+      "CC": 50,
+      "CC1h": 25
+    },
+    "expected_usd": 0.013
+  },
+  {
+    "name": "gemini-4-carbon December rate standard",
+    "model": "gemini-4-carbon",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 10000
+    },
+    "expected_usd": 0.062
+  },
+  {
+    "name": "gemini-4-neon December rate standard",
+    "model": "gemini-4-neon",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 10000
+    },
+    "expected_usd": 0.0465
+  },
+  {
+    "name": "gemini-4-hydrogen December rate standard",
+    "model": "gemini-4-hydrogen",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 10000
+    },
+    "expected_usd": 0.02325
+  },
+  {
+    "name": "glm-5.4 December rate ollama",
+    "model": "glm-5.4",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 6.06
+  },
+  {
+    "name": "ergo December rate ollama",
+    "model": "ergo",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 4.433
+  },
+  {
+    "name": "beam December rate ollama",
+    "model": "beam",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 0.54
+  },
+  {
+    "name": "kimi-k3.1-pro December rate ollama",
+    "model": "kimi-k3.1-pro",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 12.2
+  },
+  {
+    "name": "inkling-2-small December rate ollama",
+    "model": "inkling-2-small",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 1.33
+  },
+  {
+    "name": "hy4 December rate ollama",
+    "model": "hy4",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 3.377
+  },
+  {
+    "name": "mimo-v2.6-pro December rate ollama",
+    "model": "mimo-v2.6-pro",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 1.3086
+  },
+  {
+    "name": "mimo-v2.6-flash December rate ollama",
+    "model": "mimo-v2.6-flash",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 0.4228
+  },
+  {
+    "name": "voxtral-mini-transcribe-3 December rate 120 seconds",
+    "model": "voxtral-mini-transcribe-3",
+    "tokens": {
+      "AudioSeconds": 120
+    },
+    "expected_usd": 0.007
+  },
+  {
+    "name": "voxtral-mini-transcribe-3-0 December rate 120 seconds",
+    "model": "voxtral-mini-transcribe-3-0",
+    "tokens": {
+      "AudioSeconds": 120
+    },
+    "expected_usd": 0.007
+  },
+  {
+    "name": "voxtral-small-transcribe-3 December rate 120 seconds",
+    "model": "voxtral-small-transcribe-3",
+    "tokens": {
+      "AudioSeconds": 120
+    },
+    "expected_usd": 0.008
+  },
+  {
+    "name": "voxtral-small-transcribe-3-0 December rate 120 seconds",
+    "model": "voxtral-small-transcribe-3-0",
+    "tokens": {
+      "AudioSeconds": 120
+    },
+    "expected_usd": 0.008
+  },
+  {
+    "name": "qwen4-max December rate Beijing standard",
+    "model": "qwen4-max",
+    "tokens": {
+      "P": 10000,
+      "C": 1000
+    },
+    "expected_usd": 0.019174041297932
+  },
+  {
+    "name": "qwen4-35b-a3b December rate Beijing standard",
+    "model": "qwen4-35b-a3b",
+    "tokens": {
+      "P": 10000,
+      "C": 1000
+    },
+    "expected_usd": 0.000943952802355
+  },
+  {
+    "name": "MiniMax/MiniMax-M3.1-Flash December rate Beijing standard",
+    "model": "MiniMax/MiniMax-M3.1-Flash",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 5000
+    },
+    "expected_usd": 0.00213864306785
+  },
+  {
+    "name": "ZHIPU/GLM-5.4 December rate Beijing standard",
+    "model": "ZHIPU/GLM-5.4",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 5000
+    },
+    "expected_usd": 0.017404129793509
+  },
+  {
+    "name": "kimi/kimi-k3.1-pro December rate Beijing standard",
+    "model": "kimi/kimi-k3.1-pro",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 5000
+    },
+    "expected_usd": 0.030162241887909
+  },
+  {
+    "name": "kimi/kimi-k3.1-pro-highspeed December rate Beijing standard",
+    "model": "kimi/kimi-k3.1-pro-highspeed",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 5000
+    },
+    "expected_usd": 0.059365781710912
+  },
+  {
+    "name": "stepfun/step-5 December rate Beijing standard",
+    "model": "stepfun/step-5",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 5000
+    },
+    "expected_usd": 0.013790560471975
+  },
+  {
+    "name": "Xing/Xing4.1-Preview December rate Beijing standard",
+    "model": "Xing/Xing4.1-Preview",
+    "tokens": {
+      "P": 10000,
+      "C": 1000,
+      "CR": 5000
+    },
+    "expected_usd": 0.003119469026547
+  },
+  {
+    "name": "liquid/lfm-3-1.7b:free December rate free",
+    "model": "liquid/lfm-3-1.7b:free",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000
+    },
+    "expected_usd": 0.0
+  },
+  {
+    "name": "meta/muse-ember-1.1:free December rate free",
+    "model": "meta/muse-ember-1.1:free",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000
+    },
+    "expected_usd": 0.0
+  },
+  {
+    "name": "particle-ai/particle-1:free December rate free",
+    "model": "particle-ai/particle-1:free",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000
+    },
+    "expected_usd": 0.0
+  },
+  {
+    "name": "recursive/flint-v1.1:free December rate free",
+    "model": "recursive/flint-v1.1:free",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000
+    },
+    "expected_usd": 0.0
+  },
+  {
+    "name": "scaledown/toolcall:free December rate free",
+    "model": "scaledown/toolcall:free",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000
+    },
+    "expected_usd": 0.0
   }
 ]

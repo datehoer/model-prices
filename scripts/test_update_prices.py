@@ -31,8 +31,35 @@ class PriceContracts(unittest.TestCase):
         self.assertEqual(result["source_metadata"]["native"]["source"], "manual")
 
     def test_missing_source_does_not_silently_use_another_model(self):
-        with self.assertRaises(KeyError):
+        with self.assertRaisesRegex(ValueError, "no verified previous price"):
             generate({"models": {"native": "anthropic/missing"}}, {"anthropic/source": {"pricing": PRICE}})
+
+    def test_missing_source_retains_exact_verified_price_until_it_returns(self):
+        sources = {"models": {"native": "provider/native", "live": "provider/live"}}
+        catalog = {"provider/native": {"pricing": PRICE}, "provider/live": {"pricing": PRICE}}
+        prior = generate(sources, catalog)
+        changed = {"provider/live": {"pricing": {**PRICE, "prompt": "0.000003"}}}
+        result = generate(sources, changed, prior)
+        self.assertEqual(result["data"]["billing_expr"]["native"], prior["data"]["billing_expr"]["native"])
+        self.assertIn("p * 3", result["data"]["billing_expr"]["live"])
+        self.assertEqual(result["source_metadata"]["native"]["availability"], "missing_from_upstream")
+        self.assertEqual(result["source_metadata"]["native"]["last_verified_at"], prior["generated_at"])
+        self.assertEqual(generate(sources, changed, result)["source_metadata"]["native"]["last_verified_at"], prior["generated_at"])
+        restored = generate(sources, {**changed, "provider/native": changed["provider/live"]}, result)
+        self.assertIn("p * 3", restored["data"]["billing_expr"]["native"])
+        self.assertNotIn("availability", restored["source_metadata"]["native"])
+
+    def test_missing_source_cannot_use_changed_binding_or_unverified_snapshot(self):
+        sources = {"models": {"native": "provider/native"}}
+        prior = generate(sources, {"provider/native": {"pricing": PRICE}})
+        catalog = {"provider/other": {"pricing": PRICE}}
+        with self.assertRaisesRegex(ValueError, "no verified previous price"):
+            generate({"models": {"native": "provider/renamed"}}, catalog, prior)
+        prior["data"]["billing_expr"]["native"] = 'tier("standard", p * 0 + c * 0)'
+        with self.assertRaisesRegex(ValueError, "previous price is inconsistent"):
+            generate(sources, catalog, prior)
+        with self.assertRaisesRegex(ValueError, "missing required"):
+            generate(sources, {"provider/native": {"pricing": {}}}, prior)
 
     def test_non_claude_omits_unpublished_cache_categories(self):
         pricing = {"prompt": "0.000002", "completion": "0.00001", "input_cache_read": "0.0000001"}

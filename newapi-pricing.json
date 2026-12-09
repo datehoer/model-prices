@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "success": true,
-  "generated_at": "2026-11-05T07:54:23.448634+00:00",
+  "generated_at": "2026-12-09T01:11:45.605728+00:00",
   "units": "Token coefficients: USD per million tokens; fixed/task amounts: USD; OpenRouter source prices: USD per token",
   "data": {
     "billing_mode": {
@@ -49,6 +49,8 @@
       "kimi-k3": "tiered_expr",
       "kimi/kimi-k2.7-code": "tiered_expr",
       "kimi/kimi-k3": "tiered_expr",
+      "liquid/lfm-3-1.7b:free": "tiered_expr",
+      "meta/muse-ember-1.1:free": "tiered_expr",
       "mistral-medium-3": "tiered_expr",
       "mistral-medium-3-5": "tiered_expr",
       "mistral-medium-3.5": "tiered_expr",
@@ -72,6 +74,7 @@
       "nex-agi/Nex-N2.5-Pro": "tiered_expr",
       "nex-agi/Nex-N2.5-mini": "tiered_expr",
       "nvidia/nemotron-3.5-super-vl:free": "tiered_expr",
+      "particle-ai/particle-1:free": "tiered_expr",
       "qwen3.5-plus-2026-04-20": "tiered_expr",
       "qwen3.7-flash": "tiered_expr",
       "qwen3.8-2.4t-a95b": "tiered_expr",
@@ -80,6 +83,8 @@
       "qwen3.8-max-0902": "tiered_expr",
       "qwen3.8-omni-flash": "tiered_expr",
       "recursive/flint-v1.0:free": "tiered_expr",
+      "recursive/flint-v1.1:free": "tiered_expr",
+      "scaledown/toolcall:free": "tiered_expr",
       "stepfun-ai/Step-3.7-Flash": "tiered_expr",
       "vanchin/deepseek-r1": "tiered_expr",
       "vanchin/deepseek-v3.1-terminus": "tiered_expr",
@@ -89,6 +94,7 @@
       "xingchen-agi/xing4.0-29b-a4b:free": "tiered_expr",
       "MedAIBase/AntAngelMed": "tiered_expr",
       "MiniMax/MiniMax-M1-80k": "tiered_expr",
+      "MiniMax/MiniMax-M3.1-Flash": "tiered_expr",
       "MusePublic/Qwen-Image-Edit": "tiered_expr",
       "OpenGVLab/InternVL3_5-241B-A28B": "tiered_expr",
       "PaddlePaddle/ERNIE-4.5-0.3B-PT": "tiered_expr",
@@ -102,15 +108,20 @@
       "Shanghai_AI_Laboratory/Intern-S2-Preview": "tiered_expr",
       "XGenerationLab/XiYanSQL-QwenCoder-32B-2412": "tiered_expr",
       "XGenerationLab/XiYanSQL-QwenCoder-32B-2504": "tiered_expr",
+      "Xing/Xing4.1-Preview": "tiered_expr",
+      "ZHIPU/GLM-5.4": "tiered_expr",
+      "beam": "tiered_expr",
       "canopylabs/orpheus-arabic-saudi": "tiered_expr",
       "canopylabs/orpheus-v1-english": "tiered_expr",
       "chat-latest": "tiered_expr",
+      "claude-fable-5-2": "tiered_expr",
       "codestral-embed": "tiered_expr",
       "codestral-embed-2505": "tiered_expr",
       "codex-auto-review": "tiered_expr",
       "deepseek-ai/DeepSeek-V4-Pro-0813": "tiered_expr",
       "deepseek-ai/DeepSeek-V4.1-Flash": "tiered_expr",
       "early-access/EA-29B-A4B": "tiered_expr",
+      "ergo": "tiered_expr",
       "gemini-3-pro-image": "tiered_expr",
       "gemini-3.1-flash-image": "tiered_expr",
       "gemini-3.1-flash-image-preview-1k-c": "tiered_expr",
@@ -120,11 +131,15 @@
       "gemini-3.5-live-translate-preview": "tiered_expr",
       "gemini-3.5-transcribe": "tiered_expr",
       "gemini-3.5-transcribe-live": "tiered_expr",
+      "gemini-4-carbon": "tiered_expr",
+      "gemini-4-hydrogen": "tiered_expr",
+      "gemini-4-neon": "tiered_expr",
       "gemini-robotics-er-1.6-preview": "tiered_expr",
       "gemini-robotics-er-2-preview": "tiered_expr",
       "gemini-robotics-er-2-streaming-preview": "tiered_expr",
       "gemma4:31b": "tiered_expr",
       "glm-5.2-fast-preview": "tiered_expr",
+      "glm-5.4": "tiered_expr",
       "gpt-4o-mini-transcribe": "tiered_expr",
       "gpt-4o-mini-transcribe-2025-03-20": "tiered_expr",
       "gpt-4o-mini-transcribe-2025-12-15": "tiered_expr",
@@ -132,6 +147,8 @@
       "gpt-4o-transcribe-diarize": "tiered_expr",
       "gpt-5.6": "tiered_expr",
       "gpt-6.1-terra": "tiered_expr",
+      "gpt-6.2-astra": "tiered_expr",
+      "gpt-6.2-sol": "tiered_expr",
       "gpt-audio": "tiered_expr",
       "gpt-audio-1.5": "tiered_expr",
       "gpt-audio-2025-08-28": "tiered_expr",
@@ -152,14 +169,21 @@
       "grok-imagine-image-quality": "tiered_expr",
       "grok-imagine-video-1.5": "tiered_expr",
       "gui-plus": "tiered_expr",
+      "hy4": "tiered_expr",
+      "inkling-2-small": "tiered_expr",
       "kimi-k2.7-code-highspeed": "tiered_expr",
+      "kimi-k3.1-pro": "tiered_expr",
       "kimi/kimi-k2.7-code-highspeed": "tiered_expr",
+      "kimi/kimi-k3.1-pro": "tiered_expr",
+      "kimi/kimi-k3.1-pro-highspeed": "tiered_expr",
       "magistral-small-latest": "tiered_expr",
       "meituan-longcat/LongCat-Flash-Lite": "tiered_expr",
       "mercury-2": "tiered_expr",
       "mercury-2.5": "tiered_expr",
       "mercury-3": "tiered_expr",
       "midjourney": "tiered_expr",
+      "mimo-v2.6-flash": "tiered_expr",
+      "mimo-v2.6-pro": "tiered_expr",
       "minimax-m3.1-flash": "tiered_expr",
       "ministral-14b-latest": "tiered_expr",
       "mistral-code-fim-latest": "tiered_expr",
@@ -247,6 +271,9 @@
       "qwen3.8-livetranslate-flash-realtime": "tiered_expr",
       "qwen3.8-max": "tiered_expr",
       "qwen3.8-omni-flash-realtime": "tiered_expr",
+      "qwen4-35b-a3b": "tiered_expr",
+      "qwen4-max": "tiered_expr",
+      "stepfun/step-5": "tiered_expr",
       "tongyi-xiaomi-analysis-flash": "tiered_expr",
       "tongyi-xiaomi-analysis-pro": "tiered_expr",
       "unisound/unisound-u2": "tiered_expr",
@@ -255,54 +282,60 @@
       "vanchin/deepseek-v3.2-think": "tiered_expr",
       "voxtral-mini-2602": "tiered_expr",
       "voxtral-mini-latest": "tiered_expr",
+      "voxtral-mini-transcribe-3": "tiered_expr",
+      "voxtral-mini-transcribe-3-0": "tiered_expr",
+      "voxtral-small-transcribe-3": "tiered_expr",
+      "voxtral-small-transcribe-3-0": "tiered_expr",
       "whisper-large-v3-turbo": "tiered_expr",
       "z-image-turbo": "tiered_expr"
     },
     "billing_expr": {
       "MiniMax/MiniMax-M2.1": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.03)",
-      "MiniMax/MiniMax-M2.5": "tier(\"standard\", p * 0.27 + c * 0.95 + cr * 0.03)",
+      "MiniMax/MiniMax-M2.5": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.06)",
       "MiniMax/MiniMax-M3": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.06)",
-      "Qwen/Qwen3.8-27B": "tier(\"standard\", p * 0.15 + c * 1.875 + cr * 0.0375)",
+      "Qwen/Qwen3.8-27B": "tier(\"standard\", p * 0.06 + c * 1.96 + cr * 0.059)",
       "ZHIPU/GLM-5": "tier(\"standard\", p * 1 + c * 3.2 + cr * 0.2)",
       "ZHIPU/GLM-5.1": "tier(\"standard\", p * 1.4 + c * 4.4 + cr * 0.26)",
-      "ZHIPU/GLM-5.2": "tier(\"standard\", p * 0.006 + c * 6.8 + cr * 0.005)",
-      "ZHIPU/GLM-5.3": "tier(\"standard\", p * 0.0699 + c * 1.4 + cr * 0.0689)",
-      "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.15 + c * 0.5 + cr * 0.03)",
+      "ZHIPU/GLM-5.2": "tier(\"standard\", p * 0.007 + c * 5.8 + cr * 0.006)",
+      "ZHIPU/GLM-5.3": "tier(\"standard\", p * 0.0697 + c * 1.4 + cr * 0.0689)",
+      "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.105 + c * 0.34 + cr * 0.02)",
       "ZHIPU/GLM-5.3-FlashX": "tier(\"standard\", p * 0.37 + c * 1.25 + cr * 0.075)",
       "ZhipuAI/GLM-4.7-Flash": "tier(\"standard\", p * 0.0605 + c * 0.4)",
-      "ZhipuAI/GLM-5.2": "tier(\"standard\", p * 0.006 + c * 6.8 + cr * 0.005)",
+      "ZhipuAI/GLM-5.2": "tier(\"standard\", p * 0.007 + c * 5.8 + cr * 0.006)",
       "claude-fable-5-1": "tier(\"standard\", p * 10 + c * 50 + cr * 0.25 + cc * 12.5 + cc1h * 20)",
       "claude-haiku-5-5": "len < 100000 ? tier(\"standard\", p * 0.1 + c * 0.5 + cr * 0.01 + cc * 0.125 + cc1h * 0.2) : tier(\"context_100000\", p * 0.5 + c * 2.5 + cr * 0.05 + cc * 0.625 + cc1h * 1)",
       "claude-opus-5": "tier(\"standard\", p * 5 + c * 25 + cr * 0.5 + cc * 6.25 + cc1h * 10)",
       "claude-opus-5-5": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2 + cc * 5 + cc1h * 8)",
       "claude-sonnet-5": "tier(\"standard\", p * 2 + c * 10 + cr * 0.2 + cc * 2.5 + cc1h * 4)",
       "claude-sonnet-5-5": "tier(\"standard\", p * 2 + c * 10 + cr * 0.1 + cc * 2.5 + cc1h * 4)",
-      "deepseek-ai/DeepSeek-V4-Flash-0731": "tier(\"standard\", p * 0.059 + c * 0.3 + cr * 0.035)",
-      "deepseek-v4-flash-0731": "tier(\"standard\", p * 0.059 + c * 0.3 + cr * 0.035)",
-      "deepseek-v4-pro-0813": "tier(\"standard\", p * 0.107 + c * 4.278 + cr * 0.1023)",
+      "deepseek-ai/DeepSeek-V4-Flash-0731": "tier(\"standard\", p * 0.0458 + c * 0.27 + cr * 0.035)",
+      "deepseek-v4-flash-0731": "tier(\"standard\", p * 0.0458 + c * 0.27 + cr * 0.035)",
+      "deepseek-v4-pro-0813": "tier(\"standard\", p * 0.3 + c * 4.4 + cr * 0.3)",
       "gemini-3.5-flash-lite": "tier(\"standard\", p * 0.3 + c * 2.5 + cr * 0.03 + cc * 0.0833333333333333)",
       "gemini-3.6-flash": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
       "gemini-3.7-flash": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
-      "glm-5.2": "tier(\"standard\", p * 0.006 + c * 6.8 + cr * 0.005)",
-      "glm-5.3": "tier(\"standard\", p * 0.0699 + c * 1.4 + cr * 0.0689)",
-      "glm-5.3-flash": "tier(\"standard\", p * 0.15 + c * 0.5 + cr * 0.03)",
-      "glm-5.3-prime": "tier(\"standard\", p * 2.8 + c * 8.8 + cr * 0.56)",
+      "glm-5.2": "tier(\"standard\", p * 0.007 + c * 5.8 + cr * 0.006)",
+      "glm-5.3": "tier(\"standard\", p * 0.0697 + c * 1.4 + cr * 0.0689)",
+      "glm-5.3-flash": "tier(\"standard\", p * 0.105 + c * 0.34 + cr * 0.02)",
+      "glm-5.3-prime": "tier(\"standard\", p * 1.68 + c * 5.28 + cr * 0.336)",
       "gpt-5.6-luna": "len < 272000 ? tier(\"standard\", p * 0.2 + c * 1.2 + cr * 0.02 + cc * 0.25) : tier(\"context_272000\", p * 0.4 + c * 1.8 + cr * 0.04 + cc * 0.5)",
-      "gpt-5.6-sol": "len < 272000 ? tier(\"standard\", p * 4 + c * 20 + cr * 0.4 + cc * 5) : tier(\"context_272000\", p * 8 + c * 30 + cr * 0.8 + cc * 10)",
+      "gpt-5.6-sol": "len < 272000 ? tier(\"standard\", p * 5.5 + c * 33 + cr * 0.55 + cc * 6.875) : tier(\"context_272000\", p * 11 + c * 49.5 + cr * 1.1 + cc * 13.75)",
       "gpt-5.6-terra": "len < 272000 ? tier(\"standard\", p * 2 + c * 12 + cr * 0.2 + cc * 2.5) : tier(\"context_272000\", p * 4 + c * 18 + cr * 0.4 + cc * 5)",
       "gpt-6-luna": "len < 272000 ? tier(\"standard\", p * 0.1 + c * 0.5 + cr * 0.01 + cc * 0.125) : tier(\"context_272000\", p * 0.2 + c * 0.75 + cr * 0.02 + cc * 0.25)",
       "gpt-6-sol": "len < 272000 ? tier(\"standard\", p * 2 + c * 10 + cr * 0.2 + cc * 2.5) : tier(\"context_272000\", p * 4 + c * 15 + cr * 0.4 + cc * 5)",
       "gpt-6.1-sol": "len < 272000 ? tier(\"standard\", p * 2 + c * 10 + cr * 0.1 + cc * 2.5) : tier(\"context_272000\", p * 4 + c * 15 + cr * 0.2 + cc * 5)",
-      "gpt-oss:120b": "tier(\"standard\", p * 0.01 + c * 0.037 + cr * 0.009)",
+      "gpt-oss:120b": "tier(\"standard\", p * 0.09 + c * 0.36)",
       "gpt-oss:20b": "tier(\"standard\", p * 0.03 + c * 0.13 + cr * 0.03)",
       "grok-4.20-multi-agent": "len < 200000 ? tier(\"standard\", p * 1.25 + c * 2.5 + cr * 0.2) : tier(\"context_200000\", p * 2.5 + c * 5 + cr * 0.4)",
       "grok-4.5": "len < 200000 ? tier(\"standard\", p * 2 + c * 6 + cr * 0.3) : tier(\"context_200000\", p * 4 + c * 12 + cr * 0.6)",
       "grok-4.6": "len < 200000 ? tier(\"standard\", p * 2 + c * 6 + cr * 0.5) : tier(\"context_200000\", p * 4 + c * 12 + cr * 1)",
       "grok-4.7": "len < 200000 ? tier(\"standard\", p * 2 + c * 6 + cr * 0.5) : tier(\"context_200000\", p * 4 + c * 12 + cr * 1)",
-      "kimi-k2.7-code": "tier(\"standard\", p * 0.6 + c * 3.5 + cr * 0.15)",
-      "kimi-k3": "tier(\"standard\", p * 0.192 + c * 16 + cr * 0.182)",
-      "kimi/kimi-k2.7-code": "tier(\"standard\", p * 0.6 + c * 3.5 + cr * 0.15)",
-      "kimi/kimi-k3": "tier(\"standard\", p * 0.192 + c * 16 + cr * 0.182)",
+      "kimi-k2.7-code": "tier(\"standard\", p * 0.63 + c * 3.5 + cr * 0.15)",
+      "kimi-k3": "tier(\"standard\", p * 0.192 + c * 15.9 + cr * 0.182)",
+      "kimi/kimi-k2.7-code": "tier(\"standard\", p * 0.63 + c * 3.5 + cr * 0.15)",
+      "kimi/kimi-k3": "tier(\"standard\", p * 0.192 + c * 15.9 + cr * 0.182)",
+      "liquid/lfm-3-1.7b:free": "tier(\"standard\", p * 0 + c * 0)",
+      "meta/muse-ember-1.1:free": "tier(\"standard\", p * 0 + c * 0)",
       "mistral-medium-3": "tier(\"standard\", p * 0.4 + c * 2 + cr * 0.04)",
       "mistral-medium-3-5": "tier(\"standard\", p * 1.5 + c * 7.5)",
       "mistral-medium-3.5": "tier(\"standard\", p * 1.5 + c * 7.5)",
@@ -319,30 +352,34 @@
       "models/gemini-3.6-flash": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
       "models/gemini-3.7-flash": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
       "models/gemini-3.8-flash": "tier(\"standard\", p * 0.825 + c * 4.125 + cr * 0.0825 + cc * 0.0416666666666667)",
-      "models/gemini-flash-latest": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
-      "models/gemini-pro-latest": "tier(\"standard\", p * 2 + c * 10 + cr * 0.1 + cc * 0.1875)",
-      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.031 + c * 0.093 + cr * 0.015)",
+      "models/gemini-flash-latest": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075 + cc * 0.0833333333333333)",
+      "models/gemini-pro-latest": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2 + cc * 0.375)",
+      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.0765 + c * 0.2295 + cr * 0.03825)",
       "models/gemma-4-31b-it": "tier(\"standard\", p * 0.2 + c * 0.4)",
       "nex-agi/Nex-N2.5-Pro": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
       "nex-agi/Nex-N2.5-mini": "tier(\"standard\", p * 0.025 + c * 0.1 + cr * 0.0025)",
       "nvidia/nemotron-3.5-super-vl:free": "tier(\"standard\", p * 0 + c * 0)",
+      "particle-ai/particle-1:free": "tier(\"standard\", p * 0 + c * 0)",
       "qwen3.5-plus-2026-04-20": "len < 256000 ? tier(\"standard\", p * 0.3 + c * 1.8 + cc * 0.375) : tier(\"context_256000\", p * 0.375 + c * 2.25 + cc * 0.46875)",
       "qwen3.7-flash": "len < 32000 ? tier(\"standard\", p * 0.03 + c * 0.13 + cr * 0.006 + cc * 0.038) : len < 256000 ? tier(\"context_32000\", p * 0.1 + c * 0.4 + cr * 0.02 + cc * 0.125) : tier(\"context_256000\", p * 0.2 + c * 0.8 + cr * 0.04 + cc * 0.25)",
       "qwen3.8-2.4t-a95b": "tier(\"standard\", p * 2 + c * 6 + cr * 0.25)",
-      "qwen3.8-27b": "tier(\"standard\", p * 0.15 + c * 1.875 + cr * 0.0375)",
-      "qwen3.8-flash": "tier(\"standard\", p * 0.15 + c * 0.47 + cr * 0.016)",
+      "qwen3.8-27b": "tier(\"standard\", p * 0.06 + c * 1.96 + cr * 0.059)",
+      "qwen3.8-flash": "tier(\"standard\", p * 0.113 + c * 0.382 + cr * 0.014 + cc * 0.177)",
       "qwen3.8-max-0902": "tier(\"standard\", p * 2 + c * 6 + cr * 0.25)",
       "qwen3.8-omni-flash": "tier(\"standard\", p * 0.15 + c * 0.47 + cr * 0.016)",
       "recursive/flint-v1.0:free": "tier(\"standard\", p * 0 + c * 0)",
+      "recursive/flint-v1.1:free": "tier(\"standard\", p * 0 + c * 0)",
+      "scaledown/toolcall:free": "tier(\"standard\", p * 0 + c * 0)",
       "stepfun-ai/Step-3.7-Flash": "tier(\"standard\", p * 0.2 + c * 1.15 + cr * 0.04)",
       "vanchin/deepseek-r1": "tier(\"standard\", p * 0.7 + c * 2.5)",
       "vanchin/deepseek-v3.1-terminus": "tier(\"standard\", p * 0.27 + c * 1)",
-      "vanchin/deepseek-v4-pro": "tier(\"standard\", p * 1.6 + c * 3.2 + cr * 0.135)",
-      "vanchin/deepseek-v4-pro-0813": "tier(\"standard\", p * 0.107 + c * 4.278 + cr * 0.1023)",
-      "vanchin/deepseek-v4.1-flash": "tier(\"standard\", p * 0.045 + c * 0.5 + cr * 0.018)",
+      "vanchin/deepseek-v4-pro": "tier(\"standard\", p * 0.89 + c * 1.5069 + cr * 0.2)",
+      "vanchin/deepseek-v4-pro-0813": "tier(\"standard\", p * 0.3 + c * 4.4 + cr * 0.3)",
+      "vanchin/deepseek-v4.1-flash": "tier(\"standard\", p * 0.12 + c * 0.48 + cr * 0.0024)",
       "xingchen-agi/xing4.0-29b-a4b:free": "tier(\"standard\", p * 0 + c * 0)",
       "MedAIBase/AntAngelMed": "tier(\"free_inference\", p * 0 + c * 0)",
       "MiniMax/MiniMax-M1-80k": "tier(\"free_inference\", p * 0 + c * 0)",
+      "MiniMax/MiniMax-M3.1-Flash": "tier(\"beijing\", p * 0.147492625369 + c * 0.589970501475 + cr * 0.014749262537)",
       "MusePublic/Qwen-Image-Edit": "tier(\"free_inference\", p * 0 + c * 0)",
       "OpenGVLab/InternVL3_5-241B-A28B": "tier(\"free_inference\", p * 0 + c * 0)",
       "PaddlePaddle/ERNIE-4.5-0.3B-PT": "tier(\"free_inference\", p * 0 + c * 0)",
@@ -356,15 +393,20 @@
       "Shanghai_AI_Laboratory/Intern-S2-Preview": "tier(\"free_inference\", p * 0 + c * 0)",
       "XGenerationLab/XiYanSQL-QwenCoder-32B-2412": "tier(\"free_inference\", p * 0 + c * 0)",
       "XGenerationLab/XiYanSQL-QwenCoder-32B-2504": "tier(\"free_inference\", p * 0 + c * 0)",
+      "Xing/Xing4.1-Preview": "tier(\"beijing\", p * 0.221238938053 + c * 0.884955752212 + cr * 0.004424778761)",
+      "ZHIPU/GLM-5.4": "tier(\"beijing\", p * 1.17994100295 + c * 4.129793510324 + cr * 0.294985250737)",
+      "beam": "tier(\"ollama_list\", p * 0.125 + c * 0.4 + cr * 0.015)",
       "canopylabs/orpheus-arabic-saudi": "tier(\"characters\", text_chars * 40)",
       "canopylabs/orpheus-v1-english": "tier(\"characters\", text_chars * 22)",
       "chat-latest": "tier(\"standard\", p * 5 + cr * 0.5 + c * 30)",
+      "claude-fable-5-2": "tier(\"standard\", p * 8 + c * 40 + cr * 0.2 + cc * 10 + cc1h * 16)",
       "codestral-embed": "tier(\"standard\", p * 0.15 + cr * 0.015)",
       "codestral-embed-2505": "tier(\"standard\", p * 0.15 + cr * 0.015)",
       "codex-auto-review": "len <= 272000 ? tier(\"standard\", p * 5 + c * 30 + cr * 0.5) : tier(\"long_context\", p * 10 + c * 45 + cr * 1)",
       "deepseek-ai/DeepSeek-V4-Pro-0813": "tier(\"free_inference\", p * 0 + c * 0)",
       "deepseek-ai/DeepSeek-V4.1-Flash": "tier(\"free_inference\", p * 0 + c * 0)",
       "early-access/EA-29B-A4B": "tier(\"free_inference\", p * 0 + c * 0)",
+      "ergo": "tier(\"ollama_list\", p * 1.1 + c * 3.3 + cr * 0.033)",
       "gemini-3-pro-image": "tier(\"upstream\", p * 2 + c * 120)",
       "gemini-3.1-flash-image": "tier(\"upstream\", p * 0.5 + c * 60)",
       "gemini-3.1-flash-image-preview-1k-c": "tier(\"upstream\", fixed(0.0375)) * image_count",
@@ -374,11 +416,15 @@
       "gemini-3.5-live-translate-preview": "tier(\"standard\", ai * 3.5 + ao * 21)",
       "gemini-3.5-transcribe": "tier(\"standard\", ai * 2 + c * 12)",
       "gemini-3.5-transcribe-live": "tier(\"standard\", ai * 3.5 + c * 21)",
+      "gemini-4-carbon": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
+      "gemini-4-hydrogen": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
+      "gemini-4-neon": "tier(\"standard\", p * 3 + c * 15 + cr * 0.15)",
       "gemini-robotics-er-1.6-preview": "tier(\"upstream\", p * 1 + c * 5)",
       "gemini-robotics-er-2-preview": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5 + cr * 0.1) : tier(\"standard\", p * 2 + c * 10 + cr * 0.2)",
       "gemini-robotics-er-2-streaming-preview": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5) : tier(\"standard\", p * 2 + c * 10)",
       "gemma4:31b": "tier(\"cloud\", p * 0.14 + c * 0.4 + cr * 0.05)",
       "glm-5.2-fast-preview": "tier(\"beijing_1\", p * 2.3598820059 + c * 8.259587020649 + cr * 0.589970501475)",
+      "glm-5.4": "tier(\"ollama_list\", p * 1.4 + c * 4.4 + cr * 0.26)",
       "gpt-4o-mini-transcribe": "tier(\"standard\", p * 1.25 + c * 5)",
       "gpt-4o-mini-transcribe-2025-03-20": "tier(\"standard\", p * 1.25 + c * 5)",
       "gpt-4o-mini-transcribe-2025-12-15": "tier(\"standard\", p * 1.25 + c * 5)",
@@ -386,6 +432,8 @@
       "gpt-4o-transcribe-diarize": "tier(\"standard\", p * 2.5 + c * 10)",
       "gpt-5.6": "len <= 272000 ? tier(\"Short context\", p * 5 + c * 30 + cr * 0.5 + cc * 6.25) : tier(\"Long context\", p * 10 + c * 45 + cr * 1 + cc * 12.5)",
       "gpt-6.1-terra": "len <= 272000 ? tier(\"standard\", p * 1 + c * 5 + cr * 0.05 + cc * 1.25 + cc12h * 2.5) : tier(\"long_context\", p * 2 + c * 7.5 + cr * 0.1 + cc * 2.5 + cc12h * 5)",
+      "gpt-6.2-astra": "len <= 272000 ? tier(\"standard\", p * 8 + c * 40 + cr * 0.4 + cc * 10 + cc12h * 20) : tier(\"long_context\", p * 16 + c * 60 + cr * 0.8 + cc * 20 + cc12h * 40)",
+      "gpt-6.2-sol": "len <= 272000 ? tier(\"standard\", p * 2 + c * 10 + cr * 0.1 + cc * 2.5 + cc12h * 5) : tier(\"long_context\", p * 4 + c * 15 + cr * 0.2 + cc * 5 + cc12h * 10)",
       "gpt-audio": "tier(\"standard\", p * 2.5 + c * 10 + ai * 32 + ao * 64)",
       "gpt-audio-1.5": "tier(\"standard\", p * 2.5 + c * 10 + ai * 32 + ao * 64)",
       "gpt-audio-2025-08-28": "tier(\"standard\", p * 2.5 + c * 10 + ai * 32 + ao * 64)",
@@ -406,14 +454,21 @@
       "grok-imagine-image-quality": "tier(\"upstream\", fixed(0.02)) * image_count",
       "grok-imagine-video-1.5": "u(\"resolution\") == \"1080p\" ? tier(\"1080p\", u(\"seconds\") * 0.25 + u(\"input_images\") * 0.01) : u(\"resolution\") == \"720p\" ? tier(\"720p\", u(\"seconds\") * 0.14 + u(\"input_images\") * 0.01) : tier(\"480p\", u(\"seconds\") * 0.08 + u(\"input_images\") * 0.01)",
       "gui-plus": "tier(\"beijing_1\", p * 0.221238938053 + c * 0.663716814159)",
+      "hy4": "tier(\"ollama_list\", p * 0.834 + c * 2.501 + cr * 0.042)",
+      "inkling-2-small": "tier(\"ollama_list\", p * 0.3 + c * 1 + cr * 0.03)",
       "kimi-k2.7-code-highspeed": "tier(\"standard\", p * 1.917404129794 + c * 7.964601769912 + cr * 0.383480825959)",
+      "kimi-k3.1-pro": "tier(\"ollama_list\", p * 2 + c * 10 + cr * 0.2)",
       "kimi/kimi-k2.7-code-highspeed": "tier(\"beijing\", p * 1.917404129794 + c * 7.964601769912 + cr * 0.383480825959)",
+      "kimi/kimi-k3.1-pro": "tier(\"beijing\", p * 1.917404129794 + c * 10.029498525074 + cr * 0.191740412979)",
+      "kimi/kimi-k3.1-pro-highspeed": "tier(\"beijing\", p * 3.834808259587 + c * 20.058997050147 + cr * 0.191740412979)",
       "magistral-small-latest": "tier(\"standard\", p * 0.15 + cr * 0.015 + c * 0.6)",
       "meituan-longcat/LongCat-Flash-Lite": "tier(\"free_inference\", p * 0 + c * 0)",
       "mercury-2": "tier(\"standard\", p * 0.25 + c * 0.75 + cr * 0.025)",
       "mercury-2.5": "tier(\"standard\", p * 0.2 + c * 0.75 + cr * 0.02)",
       "mercury-3": "tier(\"standard\", p * 0.1 + c * 0.35 + cr * 0.01)",
       "midjourney": "tier(\"upstream\", fixed(0.036873156342))",
+      "mimo-v2.6-flash": "tier(\"ollama_list\", p * 0.14 + c * 0.28 + cr * 0.0028)",
+      "mimo-v2.6-pro": "tier(\"ollama_list\", p * 0.435 + c * 0.87 + cr * 0.0036)",
       "minimax-m3.1-flash": "tier(\"ollama_list\", p * 0.15 + cr * 0.015 + c * 0.6)",
       "ministral-14b-latest": "tier(\"standard\", p * 0.2 + cr * 0.02 + c * 0.2)",
       "mistral-code-fim-latest": "tier(\"standard\", p * 0.3 + cr * 0.03 + c * 0.9)",
@@ -501,6 +556,9 @@
       "qwen3.8-livetranslate-flash-realtime": "tier(\"beijing\", ai * 5.899705014749 + img * 0.486725663717 + c * 14.749262536873 + ao * 23.598820058997)",
       "qwen3.8-max": "tier(\"upstream\", p * 12 + c * 36)",
       "qwen3.8-omni-flash-realtime": "tier(\"beijing\", p * 0.221238938053 + ai * 0.884955752212 + c * 0.663716814159 + ao * 1.769911504425)",
+      "qwen4-35b-a3b": "tier(\"beijing\", p * 0.058997050147 + c * 0.353982300885)",
+      "qwen4-max": "tier(\"beijing\", p * 1.474926253687 + c * 4.424778761062)",
+      "stepfun/step-5": "tier(\"beijing\", p * 1.032448377581 + c * 2.949852507375 + cr * 0.103244837758)",
       "tongyi-xiaomi-analysis-flash": "tier(\"beijing_1\", p * 0.029498525074 + c * 0.058997050147 + cr * 0.005899705015)",
       "tongyi-xiaomi-analysis-pro": "tier(\"beijing_1\", p * 0.147492625369 + c * 0.398230088496 + cr * 0.029498525074)",
       "unisound/unisound-u2": "tier(\"standard\", p * 0.147492625369 + c * 0.294985250737)",
@@ -509,6 +567,10 @@
       "vanchin/deepseek-v3.2-think": "tier(\"beijing_1\", p * 0.294985250737 + c * 0.442477876106 + cr * 0.029498525074)",
       "voxtral-mini-2602": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.003))",
       "voxtral-mini-latest": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.003))",
+      "voxtral-mini-transcribe-3": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
+      "voxtral-mini-transcribe-3-0": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
+      "voxtral-small-transcribe-3": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
+      "voxtral-small-transcribe-3-0": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
       "whisper-large-v3-turbo": "tier(\"hour\", usd(max(audio_seconds, 10) / 3600 * 0.04))",
       "z-image-turbo": "u(\"prompt_extend\") == true ? tier(\"rewrite\", u(\"image_count\") * 0.029498525074) : tier(\"standard\", u(\"image_count\") * 0.014749262537)"
     }
@@ -521,15 +583,17 @@
         "prompt": "0.0000003",
         "completion": "0.0000012",
         "input_cache_read": "0.00000003"
-      }
+      },
+      "availability": "missing_from_upstream",
+      "last_verified_at": "2026-11-05T07:54:23.448634+00:00"
     },
     "MiniMax/MiniMax-M2.5": {
       "source": "openrouter",
       "source_model": "minimax/minimax-m2.5",
       "pricing": {
-        "prompt": "0.00000027",
-        "completion": "0.00000095",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000006"
       }
     },
     "MiniMax/MiniMax-M3": {
@@ -545,9 +609,9 @@
       "source": "openrouter",
       "source_model": "qwen/qwen3.8-27b",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.000001875",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006",
+        "completion": "0.00000196",
+        "input_cache_read": "0.000000059"
       }
     },
     "ZHIPU/GLM-5": {
@@ -572,16 +636,16 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.2",
       "pricing": {
-        "prompt": "0.000000006",
-        "completion": "0.0000068",
-        "input_cache_read": "0.000000005"
+        "prompt": "0.000000007",
+        "completion": "0.0000058",
+        "input_cache_read": "0.000000006"
       }
     },
     "ZHIPU/GLM-5.3": {
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3",
       "pricing": {
-        "prompt": "0.0000000699",
+        "prompt": "0.0000000697",
         "completion": "0.0000014",
         "input_cache_read": "0.0000000689"
       }
@@ -590,9 +654,9 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3-flash",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.000000105",
+        "completion": "0.00000034",
+        "input_cache_read": "0.00000002"
       }
     },
     "ZHIPU/GLM-5.3-FlashX": {
@@ -616,9 +680,9 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.2",
       "pricing": {
-        "prompt": "0.000000006",
-        "completion": "0.0000068",
-        "input_cache_read": "0.000000005"
+        "prompt": "0.000000007",
+        "completion": "0.0000058",
+        "input_cache_read": "0.000000006"
       }
     },
     "claude-fable-5-1": {
@@ -707,8 +771,8 @@
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4-flash-0731",
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.0000003",
+        "prompt": "0.0000000458",
+        "completion": "0.00000027",
         "input_cache_read": "0.000000035"
       }
     },
@@ -716,8 +780,8 @@
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4-flash-0731",
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.0000003",
+        "prompt": "0.0000000458",
+        "completion": "0.00000027",
         "input_cache_read": "0.000000035"
       }
     },
@@ -725,9 +789,9 @@
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4-pro-0813",
       "pricing": {
-        "prompt": "0.000000107",
-        "completion": "0.000004278",
-        "input_cache_read": "0.0000001023"
+        "prompt": "0.0000003",
+        "completion": "0.0000044",
+        "input_cache_read": "0.0000003"
       }
     },
     "gemini-3.5-flash-lite": {
@@ -779,16 +843,16 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.2",
       "pricing": {
-        "prompt": "0.000000006",
-        "completion": "0.0000068",
-        "input_cache_read": "0.000000005"
+        "prompt": "0.000000007",
+        "completion": "0.0000058",
+        "input_cache_read": "0.000000006"
       }
     },
     "glm-5.3": {
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3",
       "pricing": {
-        "prompt": "0.0000000699",
+        "prompt": "0.0000000697",
         "completion": "0.0000014",
         "input_cache_read": "0.0000000689"
       }
@@ -797,18 +861,18 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3-flash",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.000000105",
+        "completion": "0.00000034",
+        "input_cache_read": "0.00000002"
       }
     },
     "glm-5.3-prime": {
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3-prime",
       "pricing": {
-        "prompt": "0.0000028",
-        "completion": "0.0000088",
-        "input_cache_read": "0.00000056"
+        "prompt": "0.00000168",
+        "completion": "0.00000528",
+        "input_cache_read": "0.000000336"
       }
     },
     "gpt-5.6-luna": {
@@ -835,18 +899,18 @@
       "source": "openrouter",
       "source_model": "openai/gpt-5.6-sol",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.0000055",
+        "completion": "0.000033",
         "web_search": "0.01",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "input_cache_read": "0.00000055",
+        "input_cache_write": "0.000006875",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.000011",
+            "completion": "0.0000495",
+            "input_cache_read": "0.0000011",
+            "input_cache_write": "0.00001375"
           }
         ]
       }
@@ -935,9 +999,8 @@
       "source": "openrouter",
       "source_model": "openai/gpt-oss-120b",
       "pricing": {
-        "prompt": "0.00000001",
-        "completion": "0.000000037",
-        "input_cache_read": "0.000000009"
+        "prompt": "0.00000009",
+        "completion": "0.00000036"
       }
     },
     "gpt-oss:20b": {
@@ -1025,7 +1088,7 @@
       "source": "openrouter",
       "source_model": "moonshotai/kimi-k2.7-code",
       "pricing": {
-        "prompt": "0.0000006",
+        "prompt": "0.00000063",
         "completion": "0.0000035",
         "input_cache_read": "0.00000015"
       }
@@ -1035,7 +1098,7 @@
       "source_model": "moonshotai/kimi-k3",
       "pricing": {
         "prompt": "0.000000192",
-        "completion": "0.000016",
+        "completion": "0.0000159",
         "input_cache_read": "0.000000182"
       }
     },
@@ -1043,7 +1106,7 @@
       "source": "openrouter",
       "source_model": "moonshotai/kimi-k2.7-code",
       "pricing": {
-        "prompt": "0.0000006",
+        "prompt": "0.00000063",
         "completion": "0.0000035",
         "input_cache_read": "0.00000015"
       }
@@ -1053,8 +1116,24 @@
       "source_model": "moonshotai/kimi-k3",
       "pricing": {
         "prompt": "0.000000192",
-        "completion": "0.000016",
+        "completion": "0.0000159",
         "input_cache_read": "0.000000182"
+      }
+    },
+    "liquid/lfm-3-1.7b:free": {
+      "source": "openrouter",
+      "source_model": "liquid/lfm-3-1.7b:free",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    "meta/muse-ember-1.1:free": {
+      "source": "openrouter",
+      "source_model": "meta/muse-ember-1.1:free",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
       }
     },
     "mistral-medium-3": {
@@ -1064,7 +1143,9 @@
         "prompt": "0.0000004",
         "completion": "0.000002",
         "input_cache_read": "0.00000004"
-      }
+      },
+      "availability": "missing_from_upstream",
+      "last_verified_at": "2026-11-05T07:54:23.448634+00:00"
     },
     "mistral-medium-3-5": {
       "source": "openrouter",
@@ -1095,7 +1176,9 @@
         "internal_reasoning": "0.0000025",
         "input_cache_read": "0.00000003",
         "input_cache_write": "0.0000000833333333333333"
-      }
+      },
+      "availability": "missing_from_upstream",
+      "last_verified_at": "2026-11-05T07:54:23.448634+00:00"
     },
     "models/gemini-2.5-flash-lite": {
       "source": "openrouter",
@@ -1135,7 +1218,9 @@
             "input_cache_read": "0.00000025"
           }
         ]
-      }
+      },
+      "availability": "missing_from_upstream",
+      "last_verified_at": "2026-11-05T07:54:23.448634+00:00"
     },
     "models/gemini-3-flash-preview": {
       "source": "openrouter",
@@ -1311,39 +1396,39 @@
       "source": "openrouter",
       "source_model": "~google/gemini-flash-latest",
       "pricing": {
-        "prompt": "0.00000075",
-        "completion": "0.00000375",
-        "image": "0.00000075",
-        "audio": "0.00000075",
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "audio": "0.0000015",
         "input_audio_cache": "0.000000075",
         "web_search": "0.014",
-        "internal_reasoning": "0.00000375",
+        "internal_reasoning": "0.0000075",
         "input_cache_read": "0.000000075",
-        "input_cache_write": "0.0000000416666666666667"
+        "input_cache_write": "0.0000000833333333333333"
       }
     },
     "models/gemini-pro-latest": {
       "source": "openrouter",
       "source_model": "~google/gemini-pro-latest",
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       }
     },
     "models/gemma-4-26b-a4b-it": {
       "source": "openrouter",
       "source_model": "google/gemma-4-26b-a4b-it",
       "pricing": {
-        "prompt": "0.000000031",
-        "completion": "0.000000093",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.0000000765",
+        "completion": "0.0000002295",
+        "input_cache_read": "0.00000003825"
       }
     },
     "models/gemma-4-31b-it": {
@@ -1361,7 +1446,9 @@
         "prompt": "0.000000075",
         "completion": "0.00000025",
         "input_cache_read": "0.000000015"
-      }
+      },
+      "availability": "missing_from_upstream",
+      "last_verified_at": "2026-11-05T07:54:23.448634+00:00"
     },
     "nex-agi/Nex-N2.5-mini": {
       "source": "openrouter",
@@ -1370,11 +1457,21 @@
         "prompt": "0.000000025",
         "completion": "0.0000001",
         "input_cache_read": "0.0000000025"
-      }
+      },
+      "availability": "missing_from_upstream",
+      "last_verified_at": "2026-11-05T07:54:23.448634+00:00"
     },
     "nvidia/nemotron-3.5-super-vl:free": {
       "source": "openrouter",
       "source_model": "nvidia/nemotron-3.5-super-vl:free",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    "particle-ai/particle-1:free": {
+      "source": "openrouter",
+      "source_model": "particle-ai/particle-1:free",
       "pricing": {
         "prompt": "0",
         "completion": "0"
@@ -1436,18 +1533,19 @@
       "source": "openrouter",
       "source_model": "qwen/qwen3.8-27b",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.000001875",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006",
+        "completion": "0.00000196",
+        "input_cache_read": "0.000000059"
       }
     },
     "qwen3.8-flash": {
       "source": "openrouter",
       "source_model": "qwen/qwen3.8-flash",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.00000047",
-        "input_cache_read": "0.000000016"
+        "prompt": "0.000000113",
+        "completion": "0.000000382",
+        "input_cache_read": "0.000000014",
+        "input_cache_write": "0.000000177"
       }
     },
     "qwen3.8-max-0902": {
@@ -1471,6 +1569,24 @@
     "recursive/flint-v1.0:free": {
       "source": "openrouter",
       "source_model": "recursive/flint-v1.0:free",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "availability": "missing_from_upstream",
+      "last_verified_at": "2026-11-05T07:54:23.448634+00:00"
+    },
+    "recursive/flint-v1.1:free": {
+      "source": "openrouter",
+      "source_model": "recursive/flint-v1.1:free",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    "scaledown/toolcall:free": {
+      "source": "openrouter",
+      "source_model": "scaledown/toolcall:free",
       "pricing": {
         "prompt": "0",
         "completion": "0"
@@ -1505,27 +1621,27 @@
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4-pro",
       "pricing": {
-        "prompt": "0.0000016",
-        "completion": "0.0000032",
-        "input_cache_read": "0.000000135"
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
+        "input_cache_read": "0.0000002"
       }
     },
     "vanchin/deepseek-v4-pro-0813": {
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4-pro-0813",
       "pricing": {
-        "prompt": "0.000000107",
-        "completion": "0.000004278",
-        "input_cache_read": "0.0000001023"
+        "prompt": "0.0000003",
+        "completion": "0.0000044",
+        "input_cache_read": "0.0000003"
       }
     },
     "vanchin/deepseek-v4.1-flash": {
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4.1-flash",
       "pricing": {
-        "prompt": "0.000000045",
-        "completion": "0.0000005",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.00000012",
+        "completion": "0.00000048",
+        "input_cache_read": "0.0000000024"
       }
     },
     "xingchen-agi/xing4.0-29b-a4b:free": {
@@ -1534,7 +1650,9 @@
       "pricing": {
         "prompt": "0",
         "completion": "0"
-      }
+      },
+      "availability": "missing_from_upstream",
+      "last_verified_at": "2026-11-05T07:54:23.448634+00:00"
     },
     "MedAIBase/AntAngelMed": {
       "expression": "tier(\"free_inference\", p * 0 + c * 0)",
@@ -1550,6 +1668,18 @@
       "source_url": "https://www.modelscope.cn/docs/model-service/API-Inference/intro",
       "source_model": "MiniMax/MiniMax-M1-80k",
       "notes": "Exclusive ModelScope API-Inference route, distinct from paid API-Provider. Registered ID verified in the live /v1/models catalog. Explicit free service tariff within provider quotas; quota exhaustion still follows provider limits.",
+      "source": "official_manual"
+    },
+    "MiniMax/MiniMax-M3.1-Flash": {
+      "expression": "tier(\"beijing\", p * 0.147492625369 + c * 0.589970501475 + cr * 0.014749262537)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "MiniMax/MiniMax-M3.1-Flash",
+      "verified_at": "2026-12-09",
+      "notes": "Alibaba Model Studio Beijing pricing, converted at the catalog fixed accounting rate of 6.78 CNY/USD.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ],
       "source": "official_manual"
     },
     "MusePublic/Qwen-Image-Edit": {
@@ -1656,6 +1786,39 @@
       "notes": "Exclusive ModelScope API-Inference route, distinct from paid API-Provider. Registered ID verified in the live /v1/models catalog. Explicit free service tariff within provider quotas; quota exhaustion still follows provider limits.",
       "source": "official_manual"
     },
+    "Xing/Xing4.1-Preview": {
+      "expression": "tier(\"beijing\", p * 0.221238938053 + c * 0.884955752212 + cr * 0.004424778761)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "Xing/Xing4.1-Preview",
+      "verified_at": "2026-12-09",
+      "notes": "Alibaba Model Studio Beijing pricing, converted at the catalog fixed accounting rate of 6.78 CNY/USD.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ],
+      "source": "official_manual"
+    },
+    "ZHIPU/GLM-5.4": {
+      "expression": "tier(\"beijing\", p * 1.17994100295 + c * 4.129793510324 + cr * 0.294985250737)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "ZHIPU/GLM-5.4",
+      "verified_at": "2026-12-09",
+      "notes": "Alibaba Model Studio Beijing pricing, converted at the catalog fixed accounting rate of 6.78 CNY/USD.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ],
+      "source": "official_manual"
+    },
+    "beam": {
+      "expression": "tier(\"ollama_list\", p * 0.125 + c * 0.4 + cr * 0.015)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/beam",
+      "source_model": "beam",
+      "verified_at": "2026-12-09",
+      "notes": "Ollama hosted model published list tariff, independent of any subscription or other provider.",
+      "source": "official_manual"
+    },
     "canopylabs/orpheus-arabic-saudi": {
       "expression": "tier(\"characters\", text_chars * 40)",
       "unit": "measured",
@@ -1678,6 +1841,15 @@
       "source_url": "https://developers.openai.com/api/docs/pricing",
       "source_model": "chat-latest",
       "notes": "",
+      "source": "official_manual"
+    },
+    "claude-fable-5-2": {
+      "expression": "tier(\"standard\", p * 8 + c * 40 + cr * 0.2 + cc * 10 + cc1h * 16)",
+      "unit": "token",
+      "source_url": "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2#pricing",
+      "source_model": "claude-fable-5-2",
+      "verified_at": "2026-12-09",
+      "notes": "Anthropic Standard USD tariff used as a reference on compatible reseller routes. Fast and data-residency uplifts are separate.",
       "source": "official_manual"
     },
     "codestral-embed": {
@@ -1726,6 +1898,15 @@
       "source_url": "https://www.modelscope.cn/docs/model-service/API-Inference/intro",
       "source_model": "early-access/EA-29B-A4B",
       "notes": "Exclusive ModelScope API-Inference route, distinct from paid API-Provider. Registered ID verified in the live /v1/models catalog. Explicit free service tariff within provider quotas; quota exhaustion still follows provider limits.",
+      "source": "official_manual"
+    },
+    "ergo": {
+      "expression": "tier(\"ollama_list\", p * 1.1 + c * 3.3 + cr * 0.033)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/ergo",
+      "source_model": "ergo",
+      "verified_at": "2026-12-09",
+      "notes": "Ollama hosted model published list tariff, independent of any subscription or other provider.",
       "source": "official_manual"
     },
     "gemini-3-pro-image": {
@@ -1804,6 +1985,33 @@
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff.",
       "source": "official_manual"
     },
+    "gemini-4-carbon": {
+      "expression": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
+      "unit": "token",
+      "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
+      "source_model": "gemini-4-carbon",
+      "verified_at": "2026-12-09",
+      "notes": "Google Developer API Standard USD rates as reference. Search grounding, batch, flex and priority pricing are separate.",
+      "source": "official_manual"
+    },
+    "gemini-4-hydrogen": {
+      "expression": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
+      "unit": "token",
+      "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
+      "source_model": "gemini-4-hydrogen",
+      "verified_at": "2026-12-09",
+      "notes": "Google Developer API Standard USD rates as reference. Search grounding, batch, flex and priority pricing are separate.",
+      "source": "official_manual"
+    },
+    "gemini-4-neon": {
+      "expression": "tier(\"standard\", p * 3 + c * 15 + cr * 0.15)",
+      "unit": "token",
+      "source_url": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
+      "source_model": "gemini-4-neon",
+      "verified_at": "2026-12-09",
+      "notes": "Google Developer API Standard USD rates as reference. Search grounding, batch, flex and priority pricing are separate.",
+      "source": "official_manual"
+    },
     "gemini-robotics-er-1.6-preview": {
       "expression": "tier(\"upstream\", p * 1 + c * 5)",
       "unit": "token",
@@ -1844,6 +2052,15 @@
       "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "source_model": "glm-5.2-fast-preview",
       "notes": "Beijing region, public list prices, CNY converted at the gateway configured USDExchangeRate=6.78; existing administrator prices are preserved. Cache reference: https://help.aliyun.com/zh/model-studio/context-cache",
+      "source": "official_manual"
+    },
+    "glm-5.4": {
+      "expression": "tier(\"ollama_list\", p * 1.4 + c * 4.4 + cr * 0.26)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/glm-5.4",
+      "source_model": "glm-5.4",
+      "verified_at": "2026-12-09",
+      "notes": "Ollama hosted model published list tariff, independent of any subscription or other provider.",
       "source": "official_manual"
     },
     "gpt-4o-mini-transcribe": {
@@ -1905,6 +2122,24 @@
       "source_model": "gpt-6.1-terra",
       "verified_at": "2026-11-01",
       "notes": "Official Standard/global USD per million tokens. More than 272K input tokens changes the full-request tariff. cc is the published 30-minute write; cc12h is the 12-hour write. Batch/Flex, Fast and regional processing are separate service tariffs. This is the native OpenAI list price, not a reseller cost quote.",
+      "source": "official_manual"
+    },
+    "gpt-6.2-astra": {
+      "expression": "len <= 272000 ? tier(\"standard\", p * 8 + c * 40 + cr * 0.4 + cc * 10 + cc12h * 20) : tier(\"long_context\", p * 16 + c * 60 + cr * 0.8 + cc * 20 + cc12h * 40)",
+      "unit": "token",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "source_model": "gpt-6.2-astra",
+      "verified_at": "2026-12-09",
+      "notes": "Official global Standard reference rates for compatible reseller routes. Short context is at most 272,000 input tokens. Batch, Fast, Ultrafast, background discounts and data residency are separate.",
+      "source": "official_manual"
+    },
+    "gpt-6.2-sol": {
+      "expression": "len <= 272000 ? tier(\"standard\", p * 2 + c * 10 + cr * 0.1 + cc * 2.5 + cc12h * 5) : tier(\"long_context\", p * 4 + c * 15 + cr * 0.2 + cc * 5 + cc12h * 10)",
+      "unit": "token",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "source_model": "gpt-6.2-sol",
+      "verified_at": "2026-12-09",
+      "notes": "Official global Standard reference rates for compatible reseller routes. Short context is at most 272,000 input tokens. Batch, Fast, Ultrafast, background discounts and data residency are separate.",
       "source": "official_manual"
     },
     "gpt-audio": {
@@ -2087,12 +2322,39 @@
       "notes": "Beijing region, public list prices, CNY converted at the gateway configured USDExchangeRate=6.78; existing administrator prices are preserved. Cache reference: https://help.aliyun.com/zh/model-studio/context-cache",
       "source": "official_manual"
     },
+    "hy4": {
+      "expression": "tier(\"ollama_list\", p * 0.834 + c * 2.501 + cr * 0.042)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/hy4",
+      "source_model": "hy4",
+      "verified_at": "2026-12-09",
+      "notes": "Ollama hosted model published list tariff, independent of any subscription or other provider.",
+      "source": "official_manual"
+    },
+    "inkling-2-small": {
+      "expression": "tier(\"ollama_list\", p * 0.3 + c * 1 + cr * 0.03)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/inkling-2-small",
+      "source_model": "inkling-2-small",
+      "verified_at": "2026-12-09",
+      "notes": "Ollama hosted model published list tariff, independent of any subscription or other provider.",
+      "source": "official_manual"
+    },
     "kimi-k2.7-code-highspeed": {
       "expression": "tier(\"standard\", p * 1.917404129794 + c * 7.964601769912 + cr * 0.383480825959)",
       "unit": "token",
       "source_url": "https://platform.kimi.com/docs/pricing/chat",
       "source_model": "kimi-k2.7-code-highspeed",
       "notes": "Current official CNY per million token price verified on 2026-10-13; CNY converted at configured USDExchangeRate=6.78. Alibaba contracts are Beijing region. Unpublished cache categories are omitted. Kimi K2.7 Code HighSpeed official cache read rate is CNY 2.60/M.",
+      "source": "official_manual"
+    },
+    "kimi-k3.1-pro": {
+      "expression": "tier(\"ollama_list\", p * 2 + c * 10 + cr * 0.2)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/kimi-k3.1-pro",
+      "source_model": "kimi-k3.1-pro",
+      "verified_at": "2026-12-09",
+      "notes": "Ollama hosted model published list tariff, independent of any subscription or other provider.",
       "source": "official_manual"
     },
     "kimi/kimi-k2.7-code-highspeed": {
@@ -2102,6 +2364,30 @@
       "source_model": "kimi/kimi-k2.7-code-highspeed",
       "verified_at": "2026-11-01",
       "notes": "Official Beijing list tariff, CNY per million tokens divided by the catalog policy 6.78 CNY/USD. This is a fixed catalog conversion, not a current FX quotation. Free trial quotas are not zero-price contracts. Moonshot-hosted route in Model Studio. Implicit cache reads use the documented default 20% input rate; this exact model is listed as supported and is not a listed exception. No explicit cache-write contract is published for it.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ],
+      "source": "official_manual"
+    },
+    "kimi/kimi-k3.1-pro": {
+      "expression": "tier(\"beijing\", p * 1.917404129794 + c * 10.029498525074 + cr * 0.191740412979)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "kimi/kimi-k3.1-pro",
+      "verified_at": "2026-12-09",
+      "notes": "Alibaba Model Studio Beijing pricing, converted at the catalog fixed accounting rate of 6.78 CNY/USD.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ],
+      "source": "official_manual"
+    },
+    "kimi/kimi-k3.1-pro-highspeed": {
+      "expression": "tier(\"beijing\", p * 3.834808259587 + c * 20.058997050147 + cr * 0.191740412979)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "kimi/kimi-k3.1-pro-highspeed",
+      "verified_at": "2026-12-09",
+      "notes": "Alibaba Model Studio Beijing pricing, converted at the catalog fixed accounting rate of 6.78 CNY/USD.",
       "evidence_urls": [
         "https://help.aliyun.com/zh/model-studio/context-cache"
       ],
@@ -2153,6 +2439,24 @@
       "source_url": "https://duoyuanx.com/api/ratio_config",
       "source_model": "midjourney",
       "notes": "Published upstream CNY display tariff (quota_display_type=CNY, usd_exchange_rate=1, quota_per_unit=500000), converted to this gateway USD expression units at its configured CNY/USD rate 6.78.",
+      "source": "official_manual"
+    },
+    "mimo-v2.6-flash": {
+      "expression": "tier(\"ollama_list\", p * 0.14 + c * 0.28 + cr * 0.0028)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/mimo-v2.6-flash",
+      "source_model": "mimo-v2.6-flash",
+      "verified_at": "2026-12-09",
+      "notes": "Ollama hosted model published list tariff, independent of any subscription or other provider.",
+      "source": "official_manual"
+    },
+    "mimo-v2.6-pro": {
+      "expression": "tier(\"ollama_list\", p * 0.435 + c * 0.87 + cr * 0.0036)",
+      "unit": "token",
+      "source_url": "https://ollama.com/library/mimo-v2.6-pro",
+      "source_model": "mimo-v2.6-pro",
+      "verified_at": "2026-12-09",
+      "notes": "Ollama hosted model published list tariff, independent of any subscription or other provider.",
       "source": "official_manual"
     },
     "minimax-m3.1-flash": {
@@ -2889,6 +3193,42 @@
       "notes": "Beijing multimodal rates; output text is free when audio output is present if the official table specifies audio-only output billing. CNY / 6.78.",
       "source": "official_manual"
     },
+    "qwen4-35b-a3b": {
+      "expression": "tier(\"beijing\", p * 0.058997050147 + c * 0.353982300885)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen4-35b-a3b",
+      "verified_at": "2026-12-09",
+      "notes": "Alibaba Model Studio Beijing pricing, converted at the catalog fixed accounting rate of 6.78 CNY/USD. The expression uses published standard input and output rates; no separate cache price is assumed.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ],
+      "source": "official_manual"
+    },
+    "qwen4-max": {
+      "expression": "tier(\"beijing\", p * 1.474926253687 + c * 4.424778761062)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "qwen4-max",
+      "verified_at": "2026-12-09",
+      "notes": "Alibaba Model Studio Beijing pricing, converted at the catalog fixed accounting rate of 6.78 CNY/USD. The expression uses published standard input and output rates; no separate cache price is assumed.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ],
+      "source": "official_manual"
+    },
+    "stepfun/step-5": {
+      "expression": "tier(\"beijing\", p * 1.032448377581 + c * 2.949852507375 + cr * 0.103244837758)",
+      "unit": "token",
+      "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "source_model": "stepfun/step-5",
+      "verified_at": "2026-12-09",
+      "notes": "Alibaba Model Studio Beijing pricing, converted at the catalog fixed accounting rate of 6.78 CNY/USD.",
+      "evidence_urls": [
+        "https://help.aliyun.com/zh/model-studio/context-cache"
+      ],
+      "source": "official_manual"
+    },
     "tongyi-xiaomi-analysis-flash": {
       "expression": "tier(\"beijing_1\", p * 0.029498525074 + c * 0.058997050147 + cr * 0.005899705015)",
       "unit": "token",
@@ -2953,6 +3293,54 @@
       "source_model": "voxtral-mini-2602",
       "verified_at": "2026-11-01",
       "notes": "Official USD 0.003 per minute of uploaded audio. Exact alias confirmed by the official /v1/models catalog on 2026-11-01. File transcription only; the host requires a measurable upload before a paid upstream request. Not compatible with realtime streaming. Deprecated October 31, 2026; announced retirement April 30, 2027.",
+      "source": "official_manual"
+    },
+    "voxtral-mini-transcribe-3": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0",
+      "source_model": "voxtral-mini-transcribe-3",
+      "verified_at": "2026-12-09",
+      "notes": "Mistral Standard file transcription USD/minute. New API meters file duration on /v1/audio/transcriptions. Realtime and speech synthesis use different endpoints.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/inference/pricing"
+      ],
+      "source": "official_manual"
+    },
+    "voxtral-mini-transcribe-3-0": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0",
+      "source_model": "voxtral-mini-transcribe-3-0",
+      "verified_at": "2026-12-09",
+      "notes": "Mistral Standard file transcription USD/minute. New API meters file duration on /v1/audio/transcriptions. Realtime and speech synthesis use different endpoints.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/inference/pricing"
+      ],
+      "source": "official_manual"
+    },
+    "voxtral-small-transcribe-3": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0",
+      "source_model": "voxtral-small-transcribe-3",
+      "verified_at": "2026-12-09",
+      "notes": "Mistral Standard file transcription USD/minute. New API meters file duration on /v1/audio/transcriptions. Realtime and speech synthesis use different endpoints.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/inference/pricing"
+      ],
+      "source": "official_manual"
+    },
+    "voxtral-small-transcribe-3-0": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0",
+      "source_model": "voxtral-small-transcribe-3-0",
+      "verified_at": "2026-12-09",
+      "notes": "Mistral Standard file transcription USD/minute. New API meters file duration on /v1/audio/transcriptions. Realtime and speech synthesis use different endpoints.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/inference/pricing"
+      ],
       "source": "official_manual"
     },
     "whisper-large-v3-turbo": {
