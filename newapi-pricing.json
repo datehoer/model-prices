@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "success": true,
-  "generated_at": "2026-12-11T16:23:30.230426+00:00",
+  "generated_at": "2026-12-12T15:35:32.724660+00:00",
   "units": "Token coefficients: USD per million tokens; fixed/task amounts: USD; OpenRouter source prices: USD per token",
   "data": {
     "billing_mode": {
@@ -293,12 +293,12 @@
       "MiniMax/MiniMax-M2.1": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.03)",
       "MiniMax/MiniMax-M2.5": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.06)",
       "MiniMax/MiniMax-M3": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.06)",
-      "Qwen/Qwen3.8-27B": "tier(\"standard\", p * 0.04 + c * 1.35 + cr * 0.018)",
+      "Qwen/Qwen3.8-27B": "tier(\"standard\", p * 0.06 + c * 1.96 + cr * 0.059)",
       "ZHIPU/GLM-5": "tier(\"standard\", p * 1 + c * 3.2 + cr * 0.2)",
       "ZHIPU/GLM-5.1": "tier(\"standard\", p * 0.9394 + c * 2.9524 + cr * 0.17446)",
       "ZHIPU/GLM-5.2": "tier(\"standard\", p * 0.007 + c * 5.8 + cr * 0.006)",
       "ZHIPU/GLM-5.3": "tier(\"standard\", p * 0.0697 + c * 1.4 + cr * 0.0689)",
-      "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.105 + c * 0.34 + cr * 0.02)",
+      "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.074 + c * 0.24 + cr * 0.02)",
       "ZHIPU/GLM-5.3-FlashX": "tier(\"standard\", p * 0.37 + c * 1.25 + cr * 0.075)",
       "ZhipuAI/GLM-4.7-Flash": "tier(\"standard\", p * 0.0605 + c * 0.4)",
       "ZhipuAI/GLM-5.2": "tier(\"standard\", p * 0.007 + c * 5.8 + cr * 0.006)",
@@ -316,7 +316,7 @@
       "gemini-3.7-flash": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
       "glm-5.2": "tier(\"standard\", p * 0.007 + c * 5.8 + cr * 0.006)",
       "glm-5.3": "tier(\"standard\", p * 0.0697 + c * 1.4 + cr * 0.0689)",
-      "glm-5.3-flash": "tier(\"standard\", p * 0.105 + c * 0.34 + cr * 0.02)",
+      "glm-5.3-flash": "tier(\"standard\", p * 0.074 + c * 0.24 + cr * 0.02)",
       "glm-5.3-prime": "tier(\"standard\", p * 1.68 + c * 5.28 + cr * 0.336)",
       "gpt-5.6-luna": "len < 272000 ? tier(\"standard\", p * 0.2 + c * 1.2 + cr * 0.02 + cc * 0.25) : tier(\"context_272000\", p * 0.4 + c * 1.8 + cr * 0.04 + cc * 0.5)",
       "gpt-5.6-sol": "len < 272000 ? tier(\"standard\", p * 5.5 + c * 33 + cr * 0.55 + cc * 6.875) : tier(\"context_272000\", p * 11 + c * 49.5 + cr * 1.1 + cc * 13.75)",
@@ -331,9 +331,9 @@
       "grok-4.6": "len < 200000 ? tier(\"standard\", p * 2 + c * 6 + cr * 0.5) : tier(\"context_200000\", p * 4 + c * 12 + cr * 1)",
       "grok-4.7": "len < 200000 ? tier(\"standard\", p * 2 + c * 6 + cr * 0.5) : tier(\"context_200000\", p * 4 + c * 12 + cr * 1)",
       "kimi-k2.7-code": "tier(\"standard\", p * 0.63 + c * 3.5 + cr * 0.15)",
-      "kimi-k3": "tier(\"standard\", p * 0.192 + c * 15.9 + cr * 0.182)",
+      "kimi-k3": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.15)",
       "kimi/kimi-k2.7-code": "tier(\"standard\", p * 0.63 + c * 3.5 + cr * 0.15)",
-      "kimi/kimi-k3": "tier(\"standard\", p * 0.192 + c * 15.9 + cr * 0.182)",
+      "kimi/kimi-k3": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.15)",
       "liquid/lfm-3-1.7b:free": "tier(\"standard\", p * 0 + c * 0)",
       "meta/muse-ember-1.1:free": "tier(\"standard\", p * 0 + c * 0)",
       "mistral-medium-3": "tier(\"standard\", p * 0.4 + c * 2 + cr * 0.04)",
@@ -354,7 +354,7 @@
       "models/gemini-3.8-flash": "tier(\"standard\", p * 0.825 + c * 4.125 + cr * 0.0825 + cc * 0.0416666666666667)",
       "models/gemini-flash-latest": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075 + cc * 0.0833333333333333)",
       "models/gemini-pro-latest": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2 + cc * 0.375)",
-      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.09 + c * 0.27 + cr * 0.045)",
+      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.0675 + c * 0.2025 + cr * 0.03375)",
       "models/gemma-4-31b-it": "tier(\"standard\", p * 0.2 + c * 0.4)",
       "nex-agi/Nex-N2.5-Pro": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
       "nex-agi/Nex-N2.5-mini": "tier(\"standard\", p * 0.025 + c * 0.1 + cr * 0.0025)",
@@ -363,9 +363,9 @@
       "qwen3.5-plus-2026-04-20": "len < 256000 ? tier(\"standard\", p * 0.3 + c * 1.8 + cc * 0.375) : tier(\"context_256000\", p * 0.375 + c * 2.25 + cc * 0.46875)",
       "qwen3.7-flash": "len < 32000 ? tier(\"standard\", p * 0.03 + c * 0.13 + cr * 0.006 + cc * 0.038) : len < 256000 ? tier(\"context_32000\", p * 0.1 + c * 0.4 + cr * 0.02 + cc * 0.125) : tier(\"context_256000\", p * 0.2 + c * 0.8 + cr * 0.04 + cc * 0.25)",
       "qwen3.8-2.4t-a95b": "tier(\"standard\", p * 2 + c * 6 + cr * 0.25)",
-      "qwen3.8-27b": "tier(\"standard\", p * 0.04 + c * 1.35 + cr * 0.018)",
-      "qwen3.8-flash": "tier(\"standard\", p * 0.113 + c * 0.382 + cr * 0.014 + cc * 0.177)",
-      "qwen3.8-max-0902": "tier(\"standard\", p * 2 + c * 6 + cr * 0.25)",
+      "qwen3.8-27b": "tier(\"standard\", p * 0.06 + c * 1.96 + cr * 0.059)",
+      "qwen3.8-flash": "tier(\"standard\", p * 0.15 + c * 0.47 + cr * 0.016 + cc * 0.2)",
+      "qwen3.8-max-0902": "tier(\"standard\", p * 2 + c * 6 + cr * 0.25 + cc * 2.5)",
       "qwen3.8-omni-flash": "tier(\"standard\", p * 0.15 + c * 0.47 + cr * 0.016)",
       "recursive/flint-v1.0:free": "tier(\"standard\", p * 0 + c * 0)",
       "recursive/flint-v1.1:free": "tier(\"standard\", p * 0 + c * 0)",
@@ -373,9 +373,9 @@
       "stepfun-ai/Step-3.7-Flash": "tier(\"standard\", p * 0.2 + c * 1.15 + cr * 0.04)",
       "vanchin/deepseek-r1": "tier(\"standard\", p * 0.7 + c * 2.5)",
       "vanchin/deepseek-v3.1-terminus": "tier(\"standard\", p * 0.27 + c * 1)",
-      "vanchin/deepseek-v4-pro": "tier(\"standard\", p * 0.66431 + c * 1.551 + cr * 0.21)",
+      "vanchin/deepseek-v4-pro": "tier(\"standard\", p * 0.89 + c * 1.5069 + cr * 0.2)",
       "vanchin/deepseek-v4-pro-0813": "tier(\"standard\", p * 0.55 + c * 2 + cr * 0.3)",
-      "vanchin/deepseek-v4.1-flash": "((hour(\"UTC\") * 100 + minute(\"UTC\")) >= 0 && (hour(\"UTC\") * 100 + minute(\"UTC\")) < 1400) ? tier(\"utc_1\", p * 0.18 + c * 0.72 + cr * 0.0036) : ((hour(\"UTC\") * 100 + minute(\"UTC\")) >= 1400 || (hour(\"UTC\") * 100 + minute(\"UTC\")) < 0) ? tier(\"utc_2\", p * 0.09 + c * 0.36 + cr * 0.0018) : tier(\"standard\", p * 0.09 + c * 0.36 + cr * 0.0018)",
+      "vanchin/deepseek-v4.1-flash": "tier(\"standard\", p * 0.14 + c * 0.42 + cr * 0.0042)",
       "xingchen-agi/xing4.0-29b-a4b:free": "tier(\"standard\", p * 0 + c * 0)",
       "MedAIBase/AntAngelMed": "tier(\"free_inference\", p * 0 + c * 0)",
       "MiniMax/MiniMax-M1-80k": "tier(\"free_inference\", p * 0 + c * 0)",
@@ -609,9 +609,9 @@
       "source": "openrouter",
       "source_model": "qwen/qwen3.8-27b",
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.00000135",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.00000006",
+        "completion": "0.00000196",
+        "input_cache_read": "0.000000059"
       }
     },
     "ZHIPU/GLM-5": {
@@ -654,8 +654,8 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3-flash",
       "pricing": {
-        "prompt": "0.000000105",
-        "completion": "0.00000034",
+        "prompt": "0.000000074",
+        "completion": "0.00000024",
         "input_cache_read": "0.00000002"
       }
     },
@@ -861,8 +861,8 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3-flash",
       "pricing": {
-        "prompt": "0.000000105",
-        "completion": "0.00000034",
+        "prompt": "0.000000074",
+        "completion": "0.00000024",
         "input_cache_read": "0.00000002"
       }
     },
@@ -1097,9 +1097,9 @@
       "source": "openrouter",
       "source_model": "moonshotai/kimi-k3",
       "pricing": {
-        "prompt": "0.000000192",
-        "completion": "0.0000159",
-        "input_cache_read": "0.000000182"
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "input_cache_read": "0.00000015"
       }
     },
     "kimi/kimi-k2.7-code": {
@@ -1115,9 +1115,9 @@
       "source": "openrouter",
       "source_model": "moonshotai/kimi-k3",
       "pricing": {
-        "prompt": "0.000000192",
-        "completion": "0.0000159",
-        "input_cache_read": "0.000000182"
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "input_cache_read": "0.00000015"
       }
     },
     "liquid/lfm-3-1.7b:free": {
@@ -1426,9 +1426,9 @@
       "source": "openrouter",
       "source_model": "google/gemma-4-26b-a4b-it",
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000045"
+        "prompt": "0.0000000675",
+        "completion": "0.0000002025",
+        "input_cache_read": "0.00000003375"
       }
     },
     "models/gemma-4-31b-it": {
@@ -1535,19 +1535,19 @@
       "source": "openrouter",
       "source_model": "qwen/qwen3.8-27b",
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.00000135",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.00000006",
+        "completion": "0.00000196",
+        "input_cache_read": "0.000000059"
       }
     },
     "qwen3.8-flash": {
       "source": "openrouter",
       "source_model": "qwen/qwen3.8-flash",
       "pricing": {
-        "prompt": "0.000000113",
-        "completion": "0.000000382",
-        "input_cache_read": "0.000000014",
-        "input_cache_write": "0.000000177"
+        "prompt": "0.00000015",
+        "completion": "0.00000047",
+        "input_cache_read": "0.000000016",
+        "input_cache_write": "0.0000002"
       }
     },
     "qwen3.8-max-0902": {
@@ -1556,7 +1556,8 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
-        "input_cache_read": "0.00000025"
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.0000025"
       }
     },
     "qwen3.8-omni-flash": {
@@ -1623,9 +1624,9 @@
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4-pro",
       "pricing": {
-        "prompt": "0.00000066431",
-        "completion": "0.000001551",
-        "input_cache_read": "0.00000021"
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
+        "input_cache_read": "0.0000002"
       }
     },
     "vanchin/deepseek-v4-pro-0813": {
@@ -1641,25 +1642,9 @@
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4.1-flash",
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000036",
-        "input_cache_read": "0.0000000018",
-        "overrides": [
-          {
-            "utc_start": 0,
-            "utc_end": 1400,
-            "prompt": "0.00000018",
-            "completion": "0.00000072",
-            "input_cache_read": "0.0000000036"
-          },
-          {
-            "utc_start": 1400,
-            "utc_end": 0,
-            "prompt": "0.00000009",
-            "completion": "0.00000036",
-            "input_cache_read": "0.0000000018"
-          }
-        ]
+        "prompt": "0.00000014",
+        "completion": "0.00000042",
+        "input_cache_read": "0.0000000042"
       }
     },
     "xingchen-agi/xing4.0-29b-a4b:free": {
