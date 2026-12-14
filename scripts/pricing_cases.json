@@ -1178,5 +1178,77 @@
       "C": 1000000
     },
     "expected_usd": 0.0
+  },
+  {
+    "name": "Ollama V4.1 Flash Monday before peak",
+    "model": "ollama/deepseek-v4.1-flash",
+    "now": "2026-12-14T11:59:59Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 0.753
+  },
+  {
+    "name": "Ollama V4.1 Flash Monday peak starts",
+    "model": "ollama/deepseek-v4.1-flash",
+    "now": "2026-12-14T12:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 1.506
+  },
+  {
+    "name": "Ollama V4.1 Flash Friday before peak ends",
+    "model": "ollama/deepseek-v4.1-flash",
+    "now": "2026-12-18T17:59:59Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 1.506
+  },
+  {
+    "name": "Ollama V4.1 Flash Friday peak ends",
+    "model": "ollama/deepseek-v4.1-flash",
+    "now": "2026-12-18T18:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 0.753
+  },
+  {
+    "name": "Ollama V4.1 Flash Saturday afternoon",
+    "model": "ollama/deepseek-v4.1-flash",
+    "now": "2026-12-19T13:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 0.753
+  },
+  {
+    "name": "Ollama V4.1 Flash Sunday afternoon",
+    "model": "ollama/deepseek-v4.1-flash",
+    "now": "2026-12-20T13:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 0.753
   }
 ]

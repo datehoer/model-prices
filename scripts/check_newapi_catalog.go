@@ -12,7 +12,9 @@ import (
 	"os"
 	"path/filepath"
 	"sort"
+	"strconv"
 	"strings"
+	"time"
 
 	"github.com/QuantumNous/new-api/pkg/billingexpr"
 )
@@ -75,7 +77,16 @@ func main() {
 		// Compile the original above, then use a fixed billing clock to verify
 		// both sides of scheduled price changes independently of today's date.
 		if tc.Now != "" {
-			expression = strings.ReplaceAll(expression, "now()", fmt.Sprintf("date(%q)", tc.Now))
+			clock, err := time.Parse(time.RFC3339Nano, tc.Now)
+			if err != nil {
+				panic(fmt.Errorf("%s: invalid test clock: %w", tc.Name, err))
+			}
+			utc := clock.UTC()
+			expression = strings.NewReplacer(
+				"now()", fmt.Sprintf("date(%q)", tc.Now),
+				`hour("UTC")`, strconv.Itoa(utc.Hour()),
+				`weekday("UTC")`, strconv.Itoa(int(utc.Weekday())),
+			).Replace(expression)
 		}
 		cost, _, err := billingexpr.RunExprWithRequest(expression, tc.Tokens, billingexpr.RequestInput{
 			Body: tc.Body, Usage: tc.Usage, ImageCount: tc.ImageCount,

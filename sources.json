@@ -1107,6 +1107,14 @@
       "source_model": "nemotron-3-ultra",
       "notes": "Ollama Cloud pay-as-you-go prices per million tokens, not local inference or a zero-token subscription assumption. Exact size suffixes correspond to the registered cloud models."
     },
+    "ollama/deepseek-v4.1-flash": {
+      "expression": "weekday(\"UTC\") >= 1 && weekday(\"UTC\") <= 5 && hour(\"UTC\") >= 12 && hour(\"UTC\") < 18 ? tier(\"peak\", p * 0.3 + c * 1.2 + cr * 0.006) : tier(\"off_peak\", p * 0.15 + c * 0.6 + cr * 0.003)",
+      "unit": "token",
+      "source_url": "https://ollama.com/pricing#model-pricing",
+      "source_model": "deepseek-v4.1-flash",
+      "verified_at": "2026-12-14",
+      "notes": "Ollama Cloud USD per 1M tokens. Weekday peak pricing applies from 12:00 up to 18:00 UTC. Other hours and weekends use off-peak rates. This binding is for Ollama Cloud routes."
+    },
     "opencompass/CompassJudger-1-32B-Instruct": {
       "expression": "tier(\"free_inference\", p * 0 + c * 0)",
       "unit": "token",
