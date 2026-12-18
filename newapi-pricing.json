@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "success": true,
-  "generated_at": "2026-12-17T07:17:31.387223+00:00",
+  "generated_at": "2026-12-18T06:33:46.299722+00:00",
   "units": "Token coefficients: USD per million tokens; fixed/task amounts: USD; OpenRouter source prices: USD per token",
   "data": {
     "billing_mode": {
@@ -294,7 +294,7 @@
       "MiniMax/MiniMax-M2.1": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.03)",
       "MiniMax/MiniMax-M2.5": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.06)",
       "MiniMax/MiniMax-M3": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.06)",
-      "Qwen/Qwen3.8-27B": "tier(\"standard\", p * 0.035 + c * 1.5 + cr * 0.0175)",
+      "Qwen/Qwen3.8-27B": "tier(\"standard\", p * 0.04 + c * 1.35 + cr * 0.018)",
       "ZHIPU/GLM-5": "tier(\"standard\", p * 1 + c * 3.2 + cr * 0.2)",
       "ZHIPU/GLM-5.1": "tier(\"standard\", p * 1.4 + c * 4.4 + cr * 0.26)",
       "ZHIPU/GLM-5.2": "tier(\"standard\", p * 0.62 + c * 2.42 + cr * 0.14)",
@@ -355,7 +355,7 @@
       "models/gemini-3.8-flash": "tier(\"standard\", p * 0.825 + c * 4.125 + cr * 0.0825 + cc * 0.0416666666666667)",
       "models/gemini-flash-latest": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075 + cc * 0.0833333333333333)",
       "models/gemini-pro-latest": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2 + cc * 0.375)",
-      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.09 + c * 0.27 + cr * 0.045)",
+      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.032878 + c * 0.120553 + cr * 0.009225)",
       "models/gemma-4-31b-it": "tier(\"standard\", p * 0.2 + c * 0.4)",
       "nex-agi/Nex-N2.5-Pro": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
       "nex-agi/Nex-N2.5-mini": "tier(\"standard\", p * 0.025 + c * 0.1 + cr * 0.0025)",
@@ -364,7 +364,7 @@
       "qwen3.5-plus-2026-04-20": "len < 256000 ? tier(\"standard\", p * 0.3 + c * 1.8 + cc * 0.375) : tier(\"context_256000\", p * 0.375 + c * 2.25 + cc * 0.46875)",
       "qwen3.7-flash": "len < 32000 ? tier(\"standard\", p * 0.03 + c * 0.13 + cr * 0.006 + cc * 0.038) : len < 256000 ? tier(\"context_32000\", p * 0.1 + c * 0.4 + cr * 0.02 + cc * 0.125) : tier(\"context_256000\", p * 0.2 + c * 0.8 + cr * 0.04 + cc * 0.25)",
       "qwen3.8-2.4t-a95b": "tier(\"standard\", p * 2 + c * 6 + cr * 0.25)",
-      "qwen3.8-27b": "tier(\"standard\", p * 0.035 + c * 1.5 + cr * 0.0175)",
+      "qwen3.8-27b": "tier(\"standard\", p * 0.04 + c * 1.35 + cr * 0.018)",
       "qwen3.8-flash": "tier(\"standard\", p * 0.15 + c * 0.47 + cr * 0.016 + cc * 0.2)",
       "qwen3.8-max-0902": "tier(\"standard\", p * 2 + c * 6 + cr * 0.25 + cc * 2.5)",
       "qwen3.8-omni-flash": "tier(\"standard\", p * 0.15 + c * 0.47 + cr * 0.016)",
@@ -611,9 +611,9 @@
       "source": "openrouter",
       "source_model": "qwen/qwen3.8-27b",
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.0000015",
-        "input_cache_read": "0.0000000175"
+        "prompt": "0.00000004",
+        "completion": "0.00000135",
+        "input_cache_read": "0.000000018"
       }
     },
     "ZHIPU/GLM-5": {
@@ -1511,9 +1511,9 @@
       "source": "openrouter",
       "source_model": "google/gemma-4-26b-a4b-it",
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000045"
+        "prompt": "0.000000032878",
+        "completion": "0.000000120553",
+        "input_cache_read": "0.000000009225"
       }
     },
     "models/gemma-4-31b-it": {
@@ -1620,9 +1620,9 @@
       "source": "openrouter",
       "source_model": "qwen/qwen3.8-27b",
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.0000015",
-        "input_cache_read": "0.0000000175"
+        "prompt": "0.00000004",
+        "completion": "0.00000135",
+        "input_cache_read": "0.000000018"
       }
     },
     "qwen3.8-flash": {
