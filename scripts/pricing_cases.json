@@ -1374,5 +1374,185 @@
       "AO": 1000000
     },
     "expected_usd": 13.0
+  },
+  {
+    "name": "models/gemini-2.5-flash direct API 2026-12-25T00:00:00Z",
+    "model": "models/gemini-2.5-flash",
+    "now": "2026-12-25T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 2.83
+  },
+  {
+    "name": "gemini-2.5-flash direct API 2026-12-25T00:00:00Z",
+    "model": "gemini-2.5-flash",
+    "now": "2026-12-25T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 2.83
+  },
+  {
+    "name": "models/gemini-2.5-pro direct API 2026-12-31T23:59:59Z",
+    "model": "models/gemini-2.5-pro",
+    "now": "2026-12-31T23:59:59Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 4.575
+  },
+  {
+    "name": "models/gemini-2.5-pro direct API 2027-01-01T00:00:00Z",
+    "model": "models/gemini-2.5-pro",
+    "now": "2027-01-01T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 9.15
+  },
+  {
+    "name": "gemini-2.5-pro direct API 2026-12-31T23:59:59Z",
+    "model": "gemini-2.5-pro",
+    "now": "2026-12-31T23:59:59Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 4.575
+  },
+  {
+    "name": "gemini-2.5-pro direct API 2027-01-01T00:00:00Z",
+    "model": "gemini-2.5-pro",
+    "now": "2027-01-01T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 9.15
+  },
+  {
+    "name": "models/gemini-3.5-flash direct API 2026-12-31T23:59:59Z",
+    "model": "models/gemini-3.5-flash",
+    "now": "2026-12-31T23:59:59Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 4.575
+  },
+  {
+    "name": "models/gemini-3.5-flash direct API 2027-01-01T00:00:00Z",
+    "model": "models/gemini-3.5-flash",
+    "now": "2027-01-01T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 9.15
+  },
+  {
+    "name": "models/gemini-3.7-flash direct API 2026-12-31T23:59:59Z",
+    "model": "models/gemini-3.7-flash",
+    "now": "2026-12-31T23:59:59Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 4.575
+  },
+  {
+    "name": "models/gemini-3.7-flash direct API 2027-01-01T00:00:00Z",
+    "model": "models/gemini-3.7-flash",
+    "now": "2027-01-01T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 9.15
+  },
+  {
+    "name": "models/gemini-3.5-flash-lite direct API 2026-12-25T00:00:00Z",
+    "model": "models/gemini-3.5-flash-lite",
+    "now": "2026-12-25T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 2.83
+  },
+  {
+    "name": "models/gemini-3.6-flash direct API 2026-12-31T23:59:59Z",
+    "model": "models/gemini-3.6-flash",
+    "now": "2026-12-31T23:59:59Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 4.575
+  },
+  {
+    "name": "models/gemini-3.6-flash direct API 2027-01-01T00:00:00Z",
+    "model": "models/gemini-3.6-flash",
+    "now": "2027-01-01T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 9.15
+  },
+  {
+    "name": "models/gemini-3.8-flash direct API 2026-12-31T23:59:59Z",
+    "model": "models/gemini-3.8-flash",
+    "now": "2026-12-31T23:59:59Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 4.575
+  },
+  {
+    "name": "models/gemini-3.8-flash direct API 2027-01-01T00:00:00Z",
+    "model": "models/gemini-3.8-flash",
+    "now": "2027-01-01T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "CR": 1000000,
+      "C": 1000000,
+      "Len": 2000000
+    },
+    "expected_usd": 9.15
   }
 ]
