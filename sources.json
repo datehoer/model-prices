@@ -34,8 +34,6 @@
     "gpt-6-luna": "openai/gpt-6-luna",
     "gpt-6-sol": "openai/gpt-6-sol",
     "gpt-6.1-sol": "openai/gpt-6.1-sol",
-    "gpt-oss:120b": "openai/gpt-oss-120b",
-    "gpt-oss:20b": "openai/gpt-oss-20b",
     "grok-4.20-multi-agent": "x-ai/grok-4.20-multi-agent",
     "grok-4.5": "x-ai/grok-4.5",
     "grok-4.6": "x-ai/grok-4.6",
@@ -387,6 +385,22 @@
       "verified_at": "2026-11-01",
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff."
     },
+    "gemini-3.8-flash-lite-tts": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 6) : tier(\"standard\", p * 1 + ao * 12)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.8-flash-lite-tts",
+      "verified_at": "2026-12-25",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "gemini-3.8-flash-tts": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 9) : tier(\"standard\", p * 1 + ao * 18)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.8-flash-tts",
+      "verified_at": "2026-12-25",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
     "gemini-4-carbon": {
       "expression": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
       "unit": "token",
@@ -411,6 +425,14 @@
       "verified_at": "2026-12-09",
       "notes": "Google Developer API Standard USD rates as reference. Search grounding, batch, flex and priority pricing are separate."
     },
+    "gemini-helium": {
+      "expression": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+      "source_model": "gemini-helium",
+      "verified_at": "2026-12-25",
+      "notes": "Gemini Developer API Standard in USD per million tokens with implicit caching. Grounding fees are separate."
+    },
     "gemini-robotics-er-1.6-preview": {
       "expression": "tier(\"upstream\", p * 1 + c * 5)",
       "unit": "token",
@@ -433,6 +455,14 @@
       "source_model": "gemini-robotics-er-2-streaming-preview",
       "verified_at": "2026-11-01",
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "gemini-transcribe-1": {
+      "expression": "tier(\"standard\", ai * 1.25 + c * 7.5)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+      "source_model": "gemini-transcribe-1",
+      "verified_at": "2026-12-25",
+      "notes": "Gemini Developer API Standard transcription in USD per million audio input and text output tokens. Requires audio token usage details."
     },
     "gemma4:31b": {
       "expression": "tier(\"cloud\", p * 0.14 + c * 0.4 + cr * 0.05)",
@@ -577,6 +607,22 @@
       "source_url": "https://duoyuanx.com/api/ratio_config",
       "source_model": "gpt-image-2-all",
       "notes": "Published upstream CNY display tariff (quota_display_type=CNY, usd_exchange_rate=1, quota_per_unit=500000), converted to this gateway USD expression units at its configured CNY/USD rate 6.78."
+    },
+    "gpt-oss:120b": {
+      "expression": "tier(\"ollama_list\", p * 0.15 + c * 0.6 + cr * 0.014)",
+      "unit": "token",
+      "source_url": "https://ollama.com/pricing",
+      "source_model": "gpt-oss:120b",
+      "verified_at": "2026-12-25",
+      "notes": "Ollama Cloud pay-as-you-go prices in USD per million uncached input, output and cached input tokens. These IDs refer to the Ollama models."
+    },
+    "gpt-oss:20b": {
+      "expression": "tier(\"ollama_list\", p * 0.07 + c * 0.3 + cr * 0.035)",
+      "unit": "token",
+      "source_url": "https://ollama.com/pricing",
+      "source_model": "gpt-oss:20b",
+      "verified_at": "2026-12-25",
+      "notes": "Ollama Cloud pay-as-you-go prices in USD per million uncached input, output and cached input tokens. These IDs refer to the Ollama models."
     },
     "gpt-realtime": {
       "expression": "tier(\"standard\", p * 4 + cr * 0.4 + c * 16 + ai * 32 + ai_cr * 0.4 + ao * 64 + img * 5 + img_cr * 0.5)",
@@ -1054,6 +1100,14 @@
       "verified_at": "2026-11-01",
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Input-only text embedding tariff; no synthetic completion price."
     },
+    "models/gemini-helium": {
+      "expression": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+      "source_model": "gemini-helium",
+      "verified_at": "2026-12-25",
+      "notes": "Gemini Developer API Standard in USD per million tokens with implicit caching. Grounding fees are separate."
+    },
     "models/gemini-nano-banana-2.1": {
       "expression": "tier(\"standard\", p * 1.5 + c * 7.5 + img_o * 30)",
       "unit": "token",
@@ -1077,6 +1131,14 @@
       "source_model": "gemini-robotics-er-2-streaming-preview",
       "verified_at": "2026-11-01",
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published."
+    },
+    "models/gemini-transcribe-1": {
+      "expression": "tier(\"standard\", ai * 1.25 + c * 7.5)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+      "source_model": "gemini-transcribe-1",
+      "verified_at": "2026-12-25",
+      "notes": "Gemini Developer API Standard transcription in USD per million audio input and text output tokens. Requires audio token usage details."
     },
     "muse-spark-open": {
       "expression": "tier(\"ollama_list\", p * 1.25 + cr * 0.15 + c * 4.25)",
@@ -1106,6 +1168,14 @@
       "source_url": "https://ollama.com/pricing",
       "source_model": "nemotron-3-ultra",
       "notes": "Ollama Cloud pay-as-you-go prices per million tokens, not local inference or a zero-token subscription assumption. Exact size suffixes correspond to the registered cloud models."
+    },
+    "nemotron-3.5-super": {
+      "expression": "tier(\"ollama_list\", p * 0.19 + c * 0.63 + cr * 0.025)",
+      "unit": "token",
+      "source_url": "https://ollama.com/pricing",
+      "source_model": "nemotron-3.5-super",
+      "verified_at": "2026-12-25",
+      "notes": "Ollama Cloud pay-as-you-go prices in USD per million uncached input, output and cached input tokens. These IDs refer to the Ollama models."
     },
     "ollama/deepseek-v4.1-flash": {
       "expression": "weekday(\"UTC\") >= 1 && weekday(\"UTC\") <= 5 && hour(\"UTC\") >= 12 && hour(\"UTC\") < 18 ? tier(\"peak\", p * 0.3 + c * 1.2 + cr * 0.006) : tier(\"off_peak\", p * 0.15 + c * 0.6 + cr * 0.003)",
@@ -1576,6 +1646,17 @@
         "https://docs.mistral.ai/inference/pricing"
       ]
     },
+    "voxtral-mini-transcribe-3-1": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "source_model": "voxtral-mini-transcribe-3-1",
+      "verified_at": "2026-12-25",
+      "notes": "Mistral Standard file transcription in USD per minute of uploaded audio. Duration is measured on /v1/audio/transcriptions.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/inference/pricing"
+      ]
+    },
     "voxtral-small-transcribe-3": {
       "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
       "unit": "measured",
@@ -1594,6 +1675,17 @@
       "source_model": "voxtral-small-transcribe-3-0",
       "verified_at": "2026-12-09",
       "notes": "Mistral Standard file transcription USD/minute. New API meters file duration on /v1/audio/transcriptions. Realtime and speech synthesis use different endpoints.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/inference/pricing"
+      ]
+    },
+    "voxtral-small-transcribe-3-1": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "source_model": "voxtral-small-transcribe-3-1",
+      "verified_at": "2026-12-25",
+      "notes": "Mistral Standard file transcription in USD per minute of uploaded audio. Duration is measured on /v1/audio/transcriptions.",
       "evidence_urls": [
         "https://docs.mistral.ai/inference/pricing"
       ]

@@ -1250,5 +1250,129 @@
       "Len": 2000000
     },
     "expected_usd": 0.753
+  },
+  {
+    "name": "gpt-oss:120b standard usage",
+    "model": "gpt-oss:120b",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 0.764
+  },
+  {
+    "name": "gpt-oss:20b standard usage",
+    "model": "gpt-oss:20b",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 0.405
+  },
+  {
+    "name": "nemotron-3.5-super standard usage",
+    "model": "nemotron-3.5-super",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 0.845
+  },
+  {
+    "name": "voxtral-mini-transcribe-3-1 standard usage",
+    "model": "voxtral-mini-transcribe-3-1",
+    "tokens": {
+      "AudioSeconds": 90
+    },
+    "expected_usd": 0.00525
+  },
+  {
+    "name": "voxtral-small-transcribe-3-1 standard usage",
+    "model": "voxtral-small-transcribe-3-1",
+    "tokens": {
+      "AudioSeconds": 90
+    },
+    "expected_usd": 0.006
+  },
+  {
+    "name": "gemini-helium standard usage",
+    "model": "gemini-helium",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 9.075
+  },
+  {
+    "name": "gemini-transcribe-1 standard usage",
+    "model": "gemini-transcribe-1",
+    "tokens": {
+      "AI": 1000000,
+      "C": 1000000
+    },
+    "expected_usd": 8.75
+  },
+  {
+    "name": "models/gemini-helium standard usage",
+    "model": "models/gemini-helium",
+    "tokens": {
+      "P": 1000000,
+      "C": 1000000,
+      "CR": 1000000
+    },
+    "expected_usd": 9.075
+  },
+  {
+    "name": "models/gemini-transcribe-1 standard usage",
+    "model": "models/gemini-transcribe-1",
+    "tokens": {
+      "AI": 1000000,
+      "C": 1000000
+    },
+    "expected_usd": 8.75
+  },
+  {
+    "name": "gemini-3.8-flash-tts 2026",
+    "model": "gemini-3.8-flash-tts",
+    "now": "2026-12-25T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "AO": 1000000
+    },
+    "expected_usd": 9.5
+  },
+  {
+    "name": "gemini-3.8-flash-tts 2027",
+    "model": "gemini-3.8-flash-tts",
+    "now": "2027-12-25T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "AO": 1000000
+    },
+    "expected_usd": 19.0
+  },
+  {
+    "name": "gemini-3.8-flash-lite-tts 2026",
+    "model": "gemini-3.8-flash-lite-tts",
+    "now": "2026-12-25T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "AO": 1000000
+    },
+    "expected_usd": 6.5
+  },
+  {
+    "name": "gemini-3.8-flash-lite-tts 2027",
+    "model": "gemini-3.8-flash-lite-tts",
+    "now": "2027-12-25T00:00:00Z",
+    "tokens": {
+      "P": 1000000,
+      "AO": 1000000
+    },
+    "expected_usd": 13.0
   }
 ]

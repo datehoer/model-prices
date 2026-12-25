@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "success": true,
-  "generated_at": "2026-12-25T07:39:30.368848+00:00",
+  "generated_at": "2026-12-25T13:47:58.019298+00:00",
   "units": "Token coefficients: USD per million tokens; fixed/task amounts: USD; OpenRouter source prices: USD per token",
   "data": {
     "billing_mode": {
@@ -39,8 +39,6 @@
       "gpt-6-luna": "tiered_expr",
       "gpt-6-sol": "tiered_expr",
       "gpt-6.1-sol": "tiered_expr",
-      "gpt-oss:120b": "tiered_expr",
-      "gpt-oss:20b": "tiered_expr",
       "grok-4.20-multi-agent": "tiered_expr",
       "grok-4.5": "tiered_expr",
       "grok-4.6": "tiered_expr",
@@ -131,12 +129,16 @@
       "gemini-3.5-live-translate-preview": "tiered_expr",
       "gemini-3.5-transcribe": "tiered_expr",
       "gemini-3.5-transcribe-live": "tiered_expr",
+      "gemini-3.8-flash-lite-tts": "tiered_expr",
+      "gemini-3.8-flash-tts": "tiered_expr",
       "gemini-4-carbon": "tiered_expr",
       "gemini-4-hydrogen": "tiered_expr",
       "gemini-4-neon": "tiered_expr",
+      "gemini-helium": "tiered_expr",
       "gemini-robotics-er-1.6-preview": "tiered_expr",
       "gemini-robotics-er-2-preview": "tiered_expr",
       "gemini-robotics-er-2-streaming-preview": "tiered_expr",
+      "gemini-transcribe-1": "tiered_expr",
       "gemma4:31b": "tiered_expr",
       "glm-5.2-fast-preview": "tiered_expr",
       "glm-5.4": "tiered_expr",
@@ -155,6 +157,8 @@
       "gpt-audio-mini": "tiered_expr",
       "gpt-audio-mini-2025-12-15": "tiered_expr",
       "gpt-image-2-all": "tiered_expr",
+      "gpt-oss:120b": "tiered_expr",
+      "gpt-oss:20b": "tiered_expr",
       "gpt-realtime": "tiered_expr",
       "gpt-realtime-1.5": "tiered_expr",
       "gpt-realtime-2": "tiered_expr",
@@ -216,13 +220,16 @@
       "models/gemini-3.8-flash-tts": "tiered_expr",
       "models/gemini-4-argon": "tiered_expr",
       "models/gemini-embedding-001": "tiered_expr",
+      "models/gemini-helium": "tiered_expr",
       "models/gemini-nano-banana-2.1": "tiered_expr",
       "models/gemini-robotics-er-2-preview": "tiered_expr",
       "models/gemini-robotics-er-2-streaming-preview": "tiered_expr",
+      "models/gemini-transcribe-1": "tiered_expr",
       "muse-spark-open": "tiered_expr",
       "nemotron-3-nano:30b": "tiered_expr",
       "nemotron-3-super": "tiered_expr",
       "nemotron-3-ultra": "tiered_expr",
+      "nemotron-3.5-super": "tiered_expr",
       "ollama/deepseek-v4.1-flash": "tiered_expr",
       "opencompass/CompassJudger-1-32B-Instruct": "tiered_expr",
       "qwen-audio-3.0-realtime-flash": "tiered_expr",
@@ -285,8 +292,10 @@
       "voxtral-mini-latest": "tiered_expr",
       "voxtral-mini-transcribe-3": "tiered_expr",
       "voxtral-mini-transcribe-3-0": "tiered_expr",
+      "voxtral-mini-transcribe-3-1": "tiered_expr",
       "voxtral-small-transcribe-3": "tiered_expr",
       "voxtral-small-transcribe-3-0": "tiered_expr",
+      "voxtral-small-transcribe-3-1": "tiered_expr",
       "whisper-large-v3-turbo": "tiered_expr",
       "z-image-turbo": "tiered_expr"
     },
@@ -325,8 +334,6 @@
       "gpt-6-luna": "len < 272000 ? tier(\"standard\", p * 0.1 + c * 0.5 + cr * 0.01 + cc * 0.125) : tier(\"context_272000\", p * 0.2 + c * 0.75 + cr * 0.02 + cc * 0.25)",
       "gpt-6-sol": "len < 272000 ? tier(\"standard\", p * 2 + c * 10 + cr * 0.2 + cc * 2.5) : tier(\"context_272000\", p * 4 + c * 15 + cr * 0.4 + cc * 5)",
       "gpt-6.1-sol": "len < 272000 ? tier(\"standard\", p * 2 + c * 10 + cr * 0.1 + cc * 2.5) : tier(\"context_272000\", p * 4 + c * 15 + cr * 0.2 + cc * 5)",
-      "gpt-oss:120b": "tier(\"standard\", p * 0.09 + c * 0.36)",
-      "gpt-oss:20b": "tier(\"standard\", p * 0.03 + c * 0.13 + cr * 0.03)",
       "grok-4.20-multi-agent": "len < 200000 ? tier(\"standard\", p * 1.25 + c * 2.5 + cr * 0.2) : tier(\"context_200000\", p * 2.5 + c * 5 + cr * 0.4)",
       "grok-4.5": "len < 200000 ? tier(\"standard\", p * 2 + c * 6 + cr * 0.3) : tier(\"context_200000\", p * 4 + c * 12 + cr * 0.6)",
       "grok-4.6": "len < 200000 ? tier(\"standard\", p * 2 + c * 6 + cr * 0.5) : tier(\"context_200000\", p * 4 + c * 12 + cr * 1)",
@@ -361,7 +368,7 @@
       "nex-agi/Nex-N2.5-mini": "tier(\"standard\", p * 0.025 + c * 0.1 + cr * 0.0025)",
       "nvidia/nemotron-3.5-super-vl:free": "tier(\"standard\", p * 0 + c * 0)",
       "particle-ai/particle-1:free": "tier(\"standard\", p * 0 + c * 0)",
-      "qwen3.5-plus-2026-04-20": "len < 256000 ? tier(\"standard\", p * 0.3 + c * 1.8 + cc * 0.375) : tier(\"context_256000\", p * 0.375 + c * 2.25 + cc * 0.46875)",
+      "qwen3.5-plus-2026-04-20": "len < 256000 ? tier(\"standard\", p * 0.3 + c * 1.8 + cr * 0.03 + cc * 0.375) : tier(\"context_256000\", p * 0.375 + c * 2.25 + cr * 0.0375 + cc * 0.46875)",
       "qwen3.7-flash": "len < 32000 ? tier(\"standard\", p * 0.03 + c * 0.13 + cr * 0.006 + cc * 0.038) : len < 256000 ? tier(\"context_32000\", p * 0.1 + c * 0.4 + cr * 0.02 + cc * 0.125) : tier(\"context_256000\", p * 0.2 + c * 0.8 + cr * 0.04 + cc * 0.25)",
       "qwen3.8-2.4t-a95b": "tier(\"standard\", p * 2 + c * 6 + cr * 0.25)",
       "qwen3.8-27b": "tier(\"standard\", p * 0.06 + c * 1.96 + cr * 0.059)",
@@ -417,12 +424,16 @@
       "gemini-3.5-live-translate-preview": "tier(\"standard\", ai * 3.5 + ao * 21)",
       "gemini-3.5-transcribe": "tier(\"standard\", ai * 2 + c * 12)",
       "gemini-3.5-transcribe-live": "tier(\"standard\", ai * 3.5 + c * 21)",
+      "gemini-3.8-flash-lite-tts": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 6) : tier(\"standard\", p * 1 + ao * 12)",
+      "gemini-3.8-flash-tts": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 9) : tier(\"standard\", p * 1 + ao * 18)",
       "gemini-4-carbon": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
       "gemini-4-hydrogen": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
       "gemini-4-neon": "tier(\"standard\", p * 3 + c * 15 + cr * 0.15)",
+      "gemini-helium": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
       "gemini-robotics-er-1.6-preview": "tier(\"upstream\", p * 1 + c * 5)",
       "gemini-robotics-er-2-preview": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5 + cr * 0.1) : tier(\"standard\", p * 2 + c * 10 + cr * 0.2)",
       "gemini-robotics-er-2-streaming-preview": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5) : tier(\"standard\", p * 2 + c * 10)",
+      "gemini-transcribe-1": "tier(\"standard\", ai * 1.25 + c * 7.5)",
       "gemma4:31b": "tier(\"cloud\", p * 0.14 + c * 0.4 + cr * 0.05)",
       "glm-5.2-fast-preview": "tier(\"beijing_1\", p * 2.3598820059 + c * 8.259587020649 + cr * 0.589970501475)",
       "glm-5.4": "tier(\"ollama_list\", p * 1.4 + c * 4.4 + cr * 0.26)",
@@ -441,6 +452,8 @@
       "gpt-audio-mini": "tier(\"standard\", p * 0.6 + c * 2.4 + ai * 10 + ao * 20)",
       "gpt-audio-mini-2025-12-15": "tier(\"standard\", p * 0.6 + c * 2.4 + ai * 10 + ao * 20)",
       "gpt-image-2-all": "tier(\"upstream\", fixed(0.007374631268)) * image_count",
+      "gpt-oss:120b": "tier(\"ollama_list\", p * 0.15 + c * 0.6 + cr * 0.014)",
+      "gpt-oss:20b": "tier(\"ollama_list\", p * 0.07 + c * 0.3 + cr * 0.035)",
       "gpt-realtime": "tier(\"standard\", p * 4 + cr * 0.4 + c * 16 + ai * 32 + ai_cr * 0.4 + ao * 64 + img * 5 + img_cr * 0.5)",
       "gpt-realtime-1.5": "tier(\"standard\", p * 4 + cr * 0.4 + c * 16 + ai * 32 + ai_cr * 0.4 + ao * 64 + img * 5 + img_cr * 0.5)",
       "gpt-realtime-2": "tier(\"standard\", p * 4 + cr * 0.4 + c * 24 + ai * 32 + ai_cr * 0.4 + ao * 64 + img * 5 + img_cr * 0.5)",
@@ -502,13 +515,16 @@
       "models/gemini-3.8-flash-tts": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 9) : tier(\"standard\", p * 1 + ao * 18)",
       "models/gemini-4-argon": "now() < date(\"2026-12-01T00:00:00Z\") ? tier(\"introductory\", p * 2 + c * 10 + cr * 0.1) : tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
       "models/gemini-embedding-001": "tier(\"standard\", p * 0.15)",
+      "models/gemini-helium": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
       "models/gemini-nano-banana-2.1": "tier(\"standard\", p * 1.5 + c * 7.5 + img_o * 30)",
       "models/gemini-robotics-er-2-preview": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5 + cr * 0.1) : tier(\"standard\", p * 2 + c * 10 + cr * 0.2)",
       "models/gemini-robotics-er-2-streaming-preview": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 1 + c * 5) : tier(\"standard\", p * 2 + c * 10)",
+      "models/gemini-transcribe-1": "tier(\"standard\", ai * 1.25 + c * 7.5)",
       "muse-spark-open": "tier(\"ollama_list\", p * 1.25 + cr * 0.15 + c * 4.25)",
       "nemotron-3-nano:30b": "tier(\"cloud\", p * 0.06 + c * 0.24)",
       "nemotron-3-super": "tier(\"cloud\", p * 0.015 + c * 0.6 + cr * 0.015)",
       "nemotron-3-ultra": "tier(\"cloud\", p * 0.1 + c * 3 + cr * 0.1)",
+      "nemotron-3.5-super": "tier(\"ollama_list\", p * 0.19 + c * 0.63 + cr * 0.025)",
       "ollama/deepseek-v4.1-flash": "weekday(\"UTC\") >= 1 && weekday(\"UTC\") <= 5 && hour(\"UTC\") >= 12 && hour(\"UTC\") < 18 ? tier(\"peak\", p * 0.3 + c * 1.2 + cr * 0.006) : tier(\"off_peak\", p * 0.15 + c * 0.6 + cr * 0.003)",
       "opencompass/CompassJudger-1-32B-Instruct": "tier(\"free_inference\", p * 0 + c * 0)",
       "qwen-audio-3.0-realtime-flash": "tier(\"beijing\", p * 0.221238938053 + ai * 0.884955752212 + c * 0.663716814159 + ao * 1.769911504425)",
@@ -571,8 +587,10 @@
       "voxtral-mini-latest": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.003))",
       "voxtral-mini-transcribe-3": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
       "voxtral-mini-transcribe-3-0": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
+      "voxtral-mini-transcribe-3-1": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
       "voxtral-small-transcribe-3": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
       "voxtral-small-transcribe-3-0": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
+      "voxtral-small-transcribe-3-1": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
       "whisper-large-v3-turbo": "tier(\"hour\", usd(max(audio_seconds, 10) / 3600 * 0.04))",
       "z-image-turbo": "u(\"prompt_extend\") == true ? tier(\"rewrite\", u(\"image_count\") * 0.029498525074) : tier(\"standard\", u(\"image_count\") * 0.014749262537)"
     }
@@ -995,23 +1013,6 @@
             "input_cache_write": "0.000005"
           }
         ]
-      }
-    },
-    "gpt-oss:120b": {
-      "source": "openrouter",
-      "source_model": "openai/gpt-oss-120b",
-      "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000036"
-      }
-    },
-    "gpt-oss:20b": {
-      "source": "openrouter",
-      "source_model": "openai/gpt-oss-20b",
-      "pricing": {
-        "prompt": "0.00000003",
-        "completion": "0.00000013",
-        "input_cache_read": "0.00000003"
       }
     },
     "grok-4.20-multi-agent": {
@@ -1486,12 +1487,14 @@
       "pricing": {
         "prompt": "0.0000003",
         "completion": "0.0000018",
+        "input_cache_read": "0.00000003",
         "input_cache_write": "0.000000375",
         "overrides": [
           {
             "min_prompt_tokens": 256000,
             "prompt": "0.000000375",
             "completion": "0.00000225",
+            "input_cache_read": "0.0000000375",
             "input_cache_write": "0.00000046875"
           }
         ]
@@ -1989,6 +1992,24 @@
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Uses published token rates. Approximate blended USD/minute examples are not used as an exact duration tariff.",
       "source": "official_manual"
     },
+    "gemini-3.8-flash-lite-tts": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 6) : tier(\"standard\", p * 1 + ao * 12)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.8-flash-lite-tts",
+      "verified_at": "2026-12-25",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published.",
+      "source": "official_manual"
+    },
+    "gemini-3.8-flash-tts": {
+      "expression": "now() < date(\"2027-01-01T00:00:00Z\") ? tier(\"introductory\", p * 0.5 + ao * 9) : tier(\"standard\", p * 1 + ao * 18)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_model": "gemini-3.8-flash-tts",
+      "verified_at": "2026-12-25",
+      "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published.",
+      "source": "official_manual"
+    },
     "gemini-4-carbon": {
       "expression": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
       "unit": "token",
@@ -2016,6 +2037,15 @@
       "notes": "Google Developer API Standard USD rates as reference. Search grounding, batch, flex and priority pricing are separate.",
       "source": "official_manual"
     },
+    "gemini-helium": {
+      "expression": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+      "source_model": "gemini-helium",
+      "verified_at": "2026-12-25",
+      "notes": "Gemini Developer API Standard in USD per million tokens with implicit caching. Grounding fees are separate.",
+      "source": "official_manual"
+    },
     "gemini-robotics-er-1.6-preview": {
       "expression": "tier(\"upstream\", p * 1 + c * 5)",
       "unit": "token",
@@ -2040,6 +2070,15 @@
       "source_model": "gemini-robotics-er-2-streaming-preview",
       "verified_at": "2026-11-01",
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published.",
+      "source": "official_manual"
+    },
+    "gemini-transcribe-1": {
+      "expression": "tier(\"standard\", ai * 1.25 + c * 7.5)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+      "source_model": "gemini-transcribe-1",
+      "verified_at": "2026-12-25",
+      "notes": "Gemini Developer API Standard transcription in USD per million audio input and text output tokens. Requires audio token usage details.",
       "source": "official_manual"
     },
     "gemma4:31b": {
@@ -2202,6 +2241,24 @@
       "source_url": "https://duoyuanx.com/api/ratio_config",
       "source_model": "gpt-image-2-all",
       "notes": "Published upstream CNY display tariff (quota_display_type=CNY, usd_exchange_rate=1, quota_per_unit=500000), converted to this gateway USD expression units at its configured CNY/USD rate 6.78.",
+      "source": "official_manual"
+    },
+    "gpt-oss:120b": {
+      "expression": "tier(\"ollama_list\", p * 0.15 + c * 0.6 + cr * 0.014)",
+      "unit": "token",
+      "source_url": "https://ollama.com/pricing",
+      "source_model": "gpt-oss:120b",
+      "verified_at": "2026-12-25",
+      "notes": "Ollama Cloud pay-as-you-go prices in USD per million uncached input, output and cached input tokens. These IDs refer to the Ollama models.",
+      "source": "official_manual"
+    },
+    "gpt-oss:20b": {
+      "expression": "tier(\"ollama_list\", p * 0.07 + c * 0.3 + cr * 0.035)",
+      "unit": "token",
+      "source_url": "https://ollama.com/pricing",
+      "source_model": "gpt-oss:20b",
+      "verified_at": "2026-12-25",
+      "notes": "Ollama Cloud pay-as-you-go prices in USD per million uncached input, output and cached input tokens. These IDs refer to the Ollama models.",
       "source": "official_manual"
     },
     "gpt-realtime": {
@@ -2741,6 +2798,15 @@
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Input-only text embedding tariff; no synthetic completion price.",
       "source": "official_manual"
     },
+    "models/gemini-helium": {
+      "expression": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+      "source_model": "gemini-helium",
+      "verified_at": "2026-12-25",
+      "notes": "Gemini Developer API Standard in USD per million tokens with implicit caching. Grounding fees are separate.",
+      "source": "official_manual"
+    },
     "models/gemini-nano-banana-2.1": {
       "expression": "tier(\"standard\", p * 1.5 + c * 7.5 + img_o * 30)",
       "unit": "token",
@@ -2766,6 +2832,15 @@
       "source_model": "gemini-robotics-er-2-streaming-preview",
       "verified_at": "2026-11-01",
       "notes": "Official paid Standard Gemini Developer API USD per million tokens. The models/ form is the resource name documented at https://ai.google.dev/api/models. Optional grounding/tool charges and explicit cache-storage time are separate billing items. Native protocol and complete modality usage must be supported by the consumer; a catalog entry does not add a protocol adapter. Official introductory tariff ends before 2027-01-01. This catalog interprets the published calendar-date change at 00:00 UTC. The date condition is evaluated at billing time. No cache rate is assumed for the streaming-only model where none is published.",
+      "source": "official_manual"
+    },
+    "models/gemini-transcribe-1": {
+      "expression": "tier(\"standard\", ai * 1.25 + c * 7.5)",
+      "unit": "token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+      "source_model": "gemini-transcribe-1",
+      "verified_at": "2026-12-25",
+      "notes": "Gemini Developer API Standard transcription in USD per million audio input and text output tokens. Requires audio token usage details.",
       "source": "official_manual"
     },
     "muse-spark-open": {
@@ -2799,6 +2874,15 @@
       "source_url": "https://ollama.com/pricing",
       "source_model": "nemotron-3-ultra",
       "notes": "Ollama Cloud pay-as-you-go prices per million tokens, not local inference or a zero-token subscription assumption. Exact size suffixes correspond to the registered cloud models.",
+      "source": "official_manual"
+    },
+    "nemotron-3.5-super": {
+      "expression": "tier(\"ollama_list\", p * 0.19 + c * 0.63 + cr * 0.025)",
+      "unit": "token",
+      "source_url": "https://ollama.com/pricing",
+      "source_model": "nemotron-3.5-super",
+      "verified_at": "2026-12-25",
+      "notes": "Ollama Cloud pay-as-you-go prices in USD per million uncached input, output and cached input tokens. These IDs refer to the Ollama models.",
       "source": "official_manual"
     },
     "ollama/deepseek-v4.1-flash": {
@@ -3332,6 +3416,18 @@
       ],
       "source": "official_manual"
     },
+    "voxtral-mini-transcribe-3-1": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.0035))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "source_model": "voxtral-mini-transcribe-3-1",
+      "verified_at": "2026-12-25",
+      "notes": "Mistral Standard file transcription in USD per minute of uploaded audio. Duration is measured on /v1/audio/transcriptions.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/inference/pricing"
+      ],
+      "source": "official_manual"
+    },
     "voxtral-small-transcribe-3": {
       "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
       "unit": "measured",
@@ -3351,6 +3447,18 @@
       "source_model": "voxtral-small-transcribe-3-0",
       "verified_at": "2026-12-09",
       "notes": "Mistral Standard file transcription USD/minute. New API meters file duration on /v1/audio/transcriptions. Realtime and speech synthesis use different endpoints.",
+      "evidence_urls": [
+        "https://docs.mistral.ai/inference/pricing"
+      ],
+      "source": "official_manual"
+    },
+    "voxtral-small-transcribe-3-1": {
+      "expression": "tier(\"file_transcription\", usd(audio_seconds / 60 * 0.004))",
+      "unit": "measured",
+      "source_url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "source_model": "voxtral-small-transcribe-3-1",
+      "verified_at": "2026-12-25",
+      "notes": "Mistral Standard file transcription in USD per minute of uploaded audio. Duration is measured on /v1/audio/transcriptions.",
       "evidence_urls": [
         "https://docs.mistral.ai/inference/pricing"
       ],
