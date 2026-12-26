@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "success": true,
-  "generated_at": "2026-12-25T13:53:03.435252+00:00",
+  "generated_at": "2026-12-26T07:15:47.219083+00:00",
   "units": "Token coefficients: USD per million tokens; fixed/task amounts: USD; OpenRouter source prices: USD per token",
   "data": {
     "billing_mode": {
@@ -357,8 +357,8 @@
       "models/gemini-3.1-pro-preview-customtools": "len < 200000 ? tier(\"standard\", p * 2 + c * 12 + cr * 0.2 + cc * 0.375) : tier(\"context_200000\", p * 4 + c * 18 + cr * 0.4 + cc * 0.375)",
       "models/gemini-flash-latest": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
       "models/gemini-pro-latest": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
-      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.075 + c * 0.225 + cr * 0.0375)",
-      "models/gemma-4-31b-it": "tier(\"standard\", p * 0.069 + c * 0.115 + cr * 0.034)",
+      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.05625 + c * 0.16875 + cr * 0.028125)",
+      "models/gemma-4-31b-it": "tier(\"standard\", p * 0.069 + c * 0.116 + cr * 0.034)",
       "nex-agi/Nex-N2.5-Pro": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
       "nex-agi/Nex-N2.5-mini": "tier(\"standard\", p * 0.025 + c * 0.1 + cr * 0.0025)",
       "nvidia/nemotron-3.5-super-vl:free": "tier(\"standard\", p * 0 + c * 0)",
@@ -1314,9 +1314,9 @@
       "source": "openrouter",
       "source_model": "google/gemma-4-26b-a4b-it",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000005625",
+        "completion": "0.00000016875",
+        "input_cache_read": "0.000000028125"
       }
     },
     "models/gemma-4-31b-it": {
@@ -1324,7 +1324,7 @@
       "source_model": "google/gemma-4-31b-it",
       "pricing": {
         "prompt": "0.000000069",
-        "completion": "0.000000115",
+        "completion": "0.000000116",
         "input_cache_read": "0.000000034"
       }
     },
