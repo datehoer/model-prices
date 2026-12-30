@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "success": true,
-  "generated_at": "2026-12-29T08:19:08.531998+00:00",
+  "generated_at": "2026-12-30T07:53:59.824065+00:00",
   "units": "Token coefficients: USD per million tokens; fixed/task amounts: USD; OpenRouter source prices: USD per token",
   "data": {
     "billing_mode": {
@@ -308,12 +308,12 @@
       "Qwen/Qwen3.8-27B": "tier(\"standard\", p * 0.06 + c * 1.96 + cr * 0.059)",
       "ZHIPU/GLM-5": "tier(\"standard\", p * 0.6 + c * 1.92 + cr * 0.12)",
       "ZHIPU/GLM-5.1": "tier(\"standard\", p * 1.95 + c * 6.2 + cr * 0.312)",
-      "ZHIPU/GLM-5.2": "tier(\"standard\", p * 0.62 + c * 2.42 + cr * 0.14)",
-      "ZHIPU/GLM-5.3": "tier(\"standard\", p * 0.45 + c * 2 + cr * 0)",
+      "ZHIPU/GLM-5.2": "tier(\"standard\", p * 0.065 + c * 5.2 + cr * 0.055)",
+      "ZHIPU/GLM-5.3": "tier(\"standard\", p * 0.0774 + c * 1.554 + cr * 0.0765)",
       "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
       "ZHIPU/GLM-5.3-FlashX": "tier(\"standard\", p * 0.37 + c * 1.25 + cr * 0.075)",
       "ZhipuAI/GLM-4.7-Flash": "tier(\"standard\", p * 0.0605 + c * 0.4)",
-      "ZhipuAI/GLM-5.2": "tier(\"standard\", p * 0.62 + c * 2.42 + cr * 0.14)",
+      "ZhipuAI/GLM-5.2": "tier(\"standard\", p * 0.065 + c * 5.2 + cr * 0.055)",
       "claude-fable-5-1": "tier(\"standard\", p * 10 + c * 50 + cr * 0.25 + cc * 12.5 + cc1h * 20)",
       "claude-haiku-5-5": "len < 100000 ? tier(\"standard\", p * 0.1 + c * 0.5 + cr * 0.01 + cc * 0.125 + cc1h * 0.2) : tier(\"context_100000\", p * 0.5 + c * 2.5 + cr * 0.05 + cc * 0.625 + cc1h * 1)",
       "claude-opus-5": "tier(\"standard\", p * 5 + c * 25 + cr * 0.5 + cc * 6.25 + cc1h * 10)",
@@ -326,8 +326,8 @@
       "gemini-3.5-flash-lite": "tier(\"standard\", p * 0.3 + c * 2.5 + cr * 0.03 + cc * 0.0833333333333333)",
       "gemini-3.6-flash": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
       "gemini-3.7-flash": "tier(\"standard\", p * 0.75 + c * 3.75 + cr * 0.075 + cc * 0.0416666666666667)",
-      "glm-5.2": "tier(\"standard\", p * 0.62 + c * 2.42 + cr * 0.14)",
-      "glm-5.3": "tier(\"standard\", p * 0.45 + c * 2 + cr * 0)",
+      "glm-5.2": "tier(\"standard\", p * 0.065 + c * 5.2 + cr * 0.055)",
+      "glm-5.3": "tier(\"standard\", p * 0.0774 + c * 1.554 + cr * 0.0765)",
       "glm-5.3-flash": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
       "glm-5.3-prime": "tier(\"standard\", p * 1.68 + c * 5.28 + cr * 0.336)",
       "gpt-5.6-luna": "len < 272000 ? tier(\"standard\", p * 0.2 + c * 1.2 + cr * 0.02 + cc * 0.25) : tier(\"context_272000\", p * 0.4 + c * 1.8 + cr * 0.04 + cc * 0.5)",
@@ -358,7 +358,7 @@
       "models/gemini-flash-latest": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
       "models/gemini-pro-latest": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
       "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.075 + c * 0.225 + cr * 0.0375)",
-      "models/gemma-4-31b-it": "tier(\"standard\", p * 0.045 + c * 0.075 + cr * 0.022)",
+      "models/gemma-4-31b-it": "tier(\"standard\", p * 0.055 + c * 0.093 + cr * 0.028)",
       "nex-agi/Nex-N2.5-Pro": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
       "nex-agi/Nex-N2.5-mini": "tier(\"standard\", p * 0.025 + c * 0.1 + cr * 0.0025)",
       "nvidia/nemotron-3.5-super-vl:free": "tier(\"standard\", p * 0 + c * 0)",
@@ -376,7 +376,7 @@
       "stepfun-ai/Step-3.7-Flash": "tier(\"standard\", p * 0.2 + c * 1.15 + cr * 0.04)",
       "vanchin/deepseek-r1": "tier(\"standard\", p * 0.7 + c * 2.5)",
       "vanchin/deepseek-v3.1-terminus": "tier(\"standard\", p * 0.27 + c * 1)",
-      "vanchin/deepseek-v4-pro": "tier(\"standard\", p * 0.89 + c * 1.5069 + cr * 0.2)",
+      "vanchin/deepseek-v4-pro": "tier(\"standard\", p * 0.9 + c * 1.7 + cr * 0.08)",
       "vanchin/deepseek-v4-pro-0813": "tier(\"standard\", p * 1.32 + c * 3.96 + cr * 0.044)",
       "vanchin/deepseek-v4.1-flash": "tier(\"standard\", p * 0.05 + c * 0.24 + cr * 0.018)",
       "xingchen-agi/xing4.0-29b-a4b:free": "tier(\"standard\", p * 0 + c * 0)",
@@ -660,18 +660,18 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.2",
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
-        "input_cache_read": "0.00000014"
+        "prompt": "0.000000065",
+        "completion": "0.0000052",
+        "input_cache_read": "0.000000055"
       }
     },
     "ZHIPU/GLM-5.3": {
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3",
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000002",
-        "input_cache_read": "0"
+        "prompt": "0.0000000774",
+        "completion": "0.000001554",
+        "input_cache_read": "0.0000000765"
       }
     },
     "ZHIPU/GLM-5.3-Flash": {
@@ -704,9 +704,9 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.2",
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
-        "input_cache_read": "0.00000014"
+        "prompt": "0.000000065",
+        "completion": "0.0000052",
+        "input_cache_read": "0.000000055"
       }
     },
     "claude-fable-5-1": {
@@ -867,18 +867,18 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.2",
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
-        "input_cache_read": "0.00000014"
+        "prompt": "0.000000065",
+        "completion": "0.0000052",
+        "input_cache_read": "0.000000055"
       }
     },
     "glm-5.3": {
       "source": "openrouter",
       "source_model": "z-ai/glm-5.3",
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000002",
-        "input_cache_read": "0"
+        "prompt": "0.0000000774",
+        "completion": "0.000001554",
+        "input_cache_read": "0.0000000765"
       }
     },
     "glm-5.3-flash": {
@@ -1325,9 +1325,9 @@
       "source": "openrouter",
       "source_model": "google/gemma-4-31b-it",
       "pricing": {
-        "prompt": "0.000000045",
-        "completion": "0.000000075",
-        "input_cache_read": "0.000000022"
+        "prompt": "0.000000055",
+        "completion": "0.000000093",
+        "input_cache_read": "0.000000028"
       }
     },
     "nex-agi/Nex-N2.5-Pro": {
@@ -1515,9 +1515,9 @@
       "source": "openrouter",
       "source_model": "deepseek/deepseek-v4-pro",
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.0000009",
+        "completion": "0.0000017",
+        "input_cache_read": "0.00000008"
       }
     },
     "vanchin/deepseek-v4-pro-0813": {
