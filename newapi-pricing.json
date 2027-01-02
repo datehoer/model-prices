@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "success": true,
-  "generated_at": "2027-01-01T08:16:48.849552+00:00",
+  "generated_at": "2027-01-02T07:44:30.207030+00:00",
   "units": "Token coefficients: USD per million tokens; fixed/task amounts: USD; OpenRouter source prices: USD per token",
   "data": {
     "billing_mode": {
@@ -307,7 +307,7 @@
       "MiniMax/MiniMax-M3": "tier(\"standard\", p * 0.3 + c * 1.2 + cr * 0.06)",
       "Qwen/Qwen3.8-27B": "tier(\"standard\", p * 0.06 + c * 1.96 + cr * 0.059)",
       "ZHIPU/GLM-5": "tier(\"standard\", p * 0.6 + c * 1.92 + cr * 0.12)",
-      "ZHIPU/GLM-5.1": "tier(\"standard\", p * 1.95 + c * 6.2 + cr * 0.312)",
+      "ZHIPU/GLM-5.1": "tier(\"standard\", p * 1.19 + c * 3.74 + cr * 0.6)",
       "ZHIPU/GLM-5.2": "tier(\"standard\", p * 0.065 + c * 5.2 + cr * 0.055)",
       "ZHIPU/GLM-5.3": "tier(\"standard\", p * 0.0774 + c * 1.554 + cr * 0.0765)",
       "ZHIPU/GLM-5.3-Flash": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
@@ -347,8 +347,8 @@
       "liquid/lfm-3-1.7b:free": "tier(\"standard\", p * 0 + c * 0)",
       "meta/muse-ember-1.1:free": "tier(\"standard\", p * 0 + c * 0)",
       "mistral-medium-3": "tier(\"standard\", p * 0.4 + c * 2 + cr * 0.04)",
-      "mistral-medium-3-5": "tier(\"standard\", p * 1.5 + c * 7.5)",
-      "mistral-medium-3.5": "tier(\"standard\", p * 1.5 + c * 7.5)",
+      "mistral-medium-3-5": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.15)",
+      "mistral-medium-3.5": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.15)",
       "models/gemini-2.5-flash-lite": "tier(\"standard\", p * 0.1 + c * 0.4 + cr * 0.01 + cc * 0.0833333333333333 + ai * 0.3 + ai_cr * 0.03)",
       "models/gemini-3-flash-preview": "tier(\"standard\", p * 0.5 + c * 3 + cr * 0.05 + cc * 0.0833333333333333 + ai * 1 + ai_cr * 0.1)",
       "models/gemini-3.1-flash-lite": "tier(\"standard\", p * 0.25 + c * 1.5 + cr * 0.025 + cc * 0.0833333333333333 + ai * 0.5 + ai_cr * 0.05)",
@@ -357,7 +357,7 @@
       "models/gemini-3.1-pro-preview-customtools": "len < 200000 ? tier(\"standard\", p * 2 + c * 12 + cr * 0.2 + cc * 0.375) : tier(\"context_200000\", p * 4 + c * 18 + cr * 0.4 + cc * 0.375)",
       "models/gemini-flash-latest": "tier(\"standard\", p * 1.5 + c * 7.5 + cr * 0.075)",
       "models/gemini-pro-latest": "tier(\"standard\", p * 4 + c * 20 + cr * 0.2)",
-      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.0455 + c * 0.221 + cr * 0.02275)",
+      "models/gemma-4-26b-a4b-it": "tier(\"standard\", p * 0.032878 + c * 0.120553 + cr * 0.009225)",
       "models/gemma-4-31b-it": "tier(\"standard\", p * 0.059 + c * 0.098 + cr * 0.029)",
       "nex-agi/Nex-N2.5-Pro": "tier(\"standard\", p * 0.075 + c * 0.25 + cr * 0.015)",
       "nex-agi/Nex-N2.5-mini": "tier(\"standard\", p * 0.025 + c * 0.1 + cr * 0.0025)",
@@ -651,9 +651,9 @@
       "source": "openrouter",
       "source_model": "z-ai/glm-5.1",
       "pricing": {
-        "prompt": "0.00000195",
-        "completion": "0.0000062",
-        "input_cache_read": "0.000000312"
+        "prompt": "0.00000119",
+        "completion": "0.00000374",
+        "input_cache_read": "0.0000006"
       }
     },
     "ZHIPU/GLM-5.2": {
@@ -1161,7 +1161,8 @@
       "source_model": "mistralai/mistral-medium-3-5",
       "pricing": {
         "prompt": "0.0000015",
-        "completion": "0.0000075"
+        "completion": "0.0000075",
+        "input_cache_read": "0.00000015"
       }
     },
     "mistral-medium-3.5": {
@@ -1169,7 +1170,8 @@
       "source_model": "mistralai/mistral-medium-3-5",
       "pricing": {
         "prompt": "0.0000015",
-        "completion": "0.0000075"
+        "completion": "0.0000075",
+        "input_cache_read": "0.00000015"
       }
     },
     "models/gemini-2.5-flash-lite": {
@@ -1316,9 +1318,9 @@
       "source": "openrouter",
       "source_model": "google/gemma-4-26b-a4b-it",
       "pricing": {
-        "prompt": "0.0000000455",
-        "completion": "0.000000221",
-        "input_cache_read": "0.00000002275"
+        "prompt": "0.000000032878",
+        "completion": "0.000000120553",
+        "input_cache_read": "0.000000009225"
       }
     },
     "models/gemma-4-31b-it": {
